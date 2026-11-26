@@ -1,0 +1,136 @@
+/* APRESENTAÇÃO PESSOAL Organiza o texto e a foto usando a fonte, as cores e os componentes já definidos no CSS principal. */
+
+.pessoal-abertura {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 176px;
+  align-items: center;
+  gap: 48px;
+  padding-top: 88px;
+  padding-bottom: 64px;
+}
+
+.pessoal-introducao {
+  min-width: 0;
+}
+
+.pessoal-retrato {
+  width: 176px;
+  margin: 0;
+  border: 1px solid var(--border-subtle);
+}
+
+.pessoal-retrato img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* CARTÕES DE INTERESSES Mantém duas colunas no desktop e permite trocar apenas os itens das listas quando houver informações reais. */
+
+.interesses-grade {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  padding-bottom: 96px;
+}
+
+.interesse-card {
+  min-width: 0;
+  padding: 32px;
+  border: 1px solid var(--border-subtle);
+  background: var(--surface-soft);
+  overflow-wrap: anywhere;
+}
+
+.interesse-lista {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.interesse-lista li + li {
+  margin-top: 12px;
+}
+
+/* ABAS DE INTERESSES Usa links visuais em texto, bordas discretas e os mesmos estados de foco do portfólio. */
+
+.interesses-pessoais {
+  padding-bottom: var(--space-section);
+}
+
+.interesses-abas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.interesse-aba {
+  min-height: 48px;
+  padding: 12px 0;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.interesse-aba[aria-selected="true"], .interesse-aba:hover {
+  border-bottom-color: var(--accent-secondary);
+  color: var(--accent-secondary);
+}
+
+.interesse-aba[aria-selected="true"] {
+  font-weight: 600;
+}
+
+.interesse-painel {
+  min-width: 0;
+}
+
+.interesse-painel:focus-visible {
+  outline: 2px solid var(--accent-secondary);
+  outline-offset: 5px;
+}
+
+.interesse-painel + .interesse-painel {
+  margin-top: 24px;
+}
+
+.js .interesse-painel {
+  margin-top: 0;
+}
+
+/* RESPONSIVIDADE Empilha a apresentação e os cartões no celular sem alterar a ordem de leitura do HTML. */
+
+@media (max-width: 767.98px) {
+  .pessoal-abertura {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+
+  .pessoal-retrato {
+    width: 128px;
+  }
+
+  .interesses-grade {
+    grid-template-columns: 1fr;
+    padding-bottom: 64px;
+  }
+
+  .interesse-card {
+    padding: 24px;
+  }
+}
+
+/* QUEM SOU EU Mantém os parágrafos pessoais em uma largura confortável sem alterar a ordem fornecida por Pedro. */
+
+.quem-sou-texto .texto-leitura {
+  max-width: 74ch;
+}
+
+.quem-sou-texto .texto-leitura:last-child {
+  margin-bottom: 0;
+}

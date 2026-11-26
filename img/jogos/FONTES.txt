@@ -1,0 +1,54 @@
+FONTES DAS IMAGENS — JOGOS
+
+As capas e a arte promocional pertencem aos respectivos desenvolvedores, distribuidores e titulares. As imagens são originais dos jogos indicados, não foram geradas por IA e não implicam endosso a este portfólio.
+
+Fontes: capas verticais oficiais distribuídas pelos titulares no Steam; pôster de Minecraft no catálogo oficial Microsoft/Xbox.
+
+Otimização: conversão para WebP, remoção de metadados e redução proporcional até 400 × 600 px, preservando as proporções. O banner de The Witcher 3 utiliza a arte oficial horizontal do Steam, com recorte central e redução para 1600 × 900 px. As cores originais foram preservadas nos arquivos. Consulta em 24/11/2026.
+
+Escolha das edições representativas: Red Dead Redemption 2 é o jogo lançado originalmente em 2018 e disponibilizado para PC em 2019; Assassin’s Creed usa Black Flag.
+
+the-witcher-3.webp — The Witcher 3: Wild Hunt — Remastered
+Página do jogo: https://store.steampowered.com/app/292030/
+Imagem: https://cdn.akamai.steamstatic.com/steam/apps/292030/library_600x900.jpg
+
+the-witcher-3-banner.webp — arte promocional de The Witcher 3: Wild Hunt
+Página do jogo: https://store.steampowered.com/app/292030/
+Imagem: https://cdn.akamai.steamstatic.com/steam/apps/292030/library_hero.jpg
+
+cyberpunk-2077.webp — Cyberpunk 2077
+Página do jogo: https://store.steampowered.com/app/1091500/
+Imagem: https://cdn.akamai.steamstatic.com/steam/apps/1091500/library_600x900.jpg
+
+red-dead-redemption-2.webp — Red Dead Redemption 2
+Página do jogo: https://store.steampowered.com/app/1174180/
+Imagem: https://cdn.akamai.steamstatic.com/steam/apps/1174180/library_600x900_2x.jpg
+
+war-thunder.webp — War Thunder
+Página do jogo: https://store.steampowered.com/app/236390/
+Imagem: https://cdn.akamai.steamstatic.com/steam/apps/236390/library_600x900.jpg
+
+hell-let-loose.webp — Hell Let Loose
+Página do jogo: https://store.steampowered.com/app/686810/
+Imagem: https://cdn.akamai.steamstatic.com/steam/apps/686810/library_600x900.jpg
+
+hearts-of-iron-iv.webp — Hearts of Iron IV
+Página do jogo: https://store.steampowered.com/app/394360/
+Imagem: https://cdn.akamai.steamstatic.com/steam/apps/394360/library_600x900.jpg
+
+batman-arkham-knight.webp — Batman™: Arkham Knight
+Página do jogo: https://store.steampowered.com/app/208650/
+Imagem: https://cdn.akamai.steamstatic.com/steam/apps/208650/library_600x900.jpg
+
+crusader-kings-iii.webp — Crusader Kings III
+Página do jogo: https://store.steampowered.com/app/1158310/
+Imagem: https://cdn.akamai.steamstatic.com/steam/apps/1158310/library_600x900.jpg
+
+minecraft.webp — Minecraft: Java & Bedrock Edition for PC
+Página do jogo: https://www.minecraft.net/en-us/store/minecraft-java-bedrock-edition-pc
+Loja oficial: https://www.xbox.com/en-US/games/store/minecraft-java-bedrock-edition-for-pc/9NXP44L49SHJ
+Imagem: https://store-images.s-microsoft.com/image/apps.808.14492077886571533.be42f4bd-887b-4430-8ed0-622341b4d2b0.c8274c53-105e-478b-9f4b-41b8088210a3
+
+assassins-creed.webp — Assassin’s Creed® IV Black Flag™
+Página do jogo: https://store.steampowered.com/app/242050/
+Imagem: https://cdn.akamai.steamstatic.com/steam/apps/242050/library_600x900.jpg

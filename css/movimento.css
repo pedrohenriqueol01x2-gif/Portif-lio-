@@ -1,0 +1,181 @@
+/* LUZ NOS DIVISORES Faz as três cores percorrerem o caminho angular completo, mantendo um traço de apoio discreto. */
+
+.linha-angular.linha-em-movimento > path:first-child {
+  stroke: var(--border-subtle);
+  stroke-opacity: .7;
+}
+
+.linha-angular.linha-em-movimento > .linha-destaque,
+.linha-angular.linha-em-movimento > .linha-interacao,
+.linha-angular.linha-em-movimento > .linha-complementar {
+  opacity: 0;
+}
+
+.linha-angular .linha-led {
+  fill: none;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-dasharray: 180 820;
+  stroke-dashoffset: 0;
+  animation: luz-percorrer 12s linear infinite;
+}
+
+.linha-angular .linha-led-primaria {
+  stroke: var(--accent-primary);
+}
+
+.linha-angular .linha-led-secundaria {
+  stroke: var(--accent-secondary);
+  animation-delay: -4s;
+}
+
+.linha-angular .linha-led-terciaria {
+  stroke: var(--accent-tertiary);
+  animation-delay: -8s;
+}
+
+@keyframes luz-percorrer {
+  to { stroke-dashoffset: -1000; }
+}
+
+/* FAIXA DE FERRAMENTAS Mantém a lista original acessível e repete somente sua aparência para fechar a volta sem saltos. */
+
+.tecnologias-janela {
+  min-width: 0;
+  padding: 8px;
+  margin: -8px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  scrollbar-color: var(--border-subtle) transparent;
+  overscroll-behavior-x: contain;
+  touch-action: pan-x pan-y pinch-zoom;
+}
+
+.tecnologias-janela:focus-visible {
+  outline: 2px solid var(--accent-secondary);
+  outline-offset: 4px;
+}
+
+.tecnologias-janela .tecnologias-lista {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 32px;
+}
+
+.tecnologias-faixa {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  width: max-content;
+  max-width: 100%;
+}
+
+.tecnologias-janela.tecnologias-movimento .tecnologias-faixa {
+  max-width: none;
+  animation: ferramentas-percorrer var(--tecnologias-duracao, 30s) linear infinite;
+  will-change: transform;
+}
+
+.tecnologias-movimento .tecnologias-lista {
+  width: max-content;
+  flex: none;
+  flex-wrap: nowrap;
+}
+
+.tecnologias-movimento .tecnologias-lista > li {
+  flex: none;
+}
+
+.tecnologias-copia {
+  pointer-events: none;
+  user-select: none;
+}
+
+.tecnologias-janela:focus-within .tecnologias-faixa {
+  animation-play-state: paused;
+}
+
+@media (hover: hover) {
+  .tecnologias-janela:hover .tecnologias-faixa {
+    animation-play-state: paused;
+  }
+}
+
+.tecnologias-janela:focus-within .tecnologias-faixa,
+.tecnologias-janela.tecnologias-em-uso .tecnologias-faixa {
+  transform: none !important;
+  animation-play-state: paused;
+  will-change: auto;
+}
+
+@keyframes ferramentas-percorrer {
+  to { transform: translate3d(calc(0px - var(--tecnologias-distancia)), 0, 0); }
+}
+
+/* PAUSA DOS EFEITOS Economiza trabalho fora da tela e oferece uma pausa explícita junto aos links do rodapé. */
+
+.efeito-fora-da-tela .tecnologias-faixa,
+.linha-angular.efeito-fora-da-tela .linha-led,
+.efeitos-documento-oculto .tecnologias-faixa,
+.efeitos-documento-oculto .linha-led,
+.efeitos-pausados .tecnologias-faixa,
+.efeitos-pausados .linha-led {
+  animation-play-state: paused !important;
+}
+
+.controle-efeitos {
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--accent-secondary);
+  text-align: left;
+}
+
+.controle-efeitos:hover {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+/* PREFERÊNCIAS DE LEITURA Devolve a faixa à lista estática e preserva os acentos originais quando o movimento não é adequado. */
+
+@media (prefers-reduced-motion: reduce), (forced-colors: active) {
+  .linha-angular .linha-led,
+  .tecnologias-copia,
+  .controle-efeitos {
+    display: none !important;
+  }
+
+  .linha-angular.linha-em-movimento > .linha-destaque,
+  .linha-angular.linha-em-movimento > .linha-interacao,
+  .linha-angular.linha-em-movimento > .linha-complementar {
+    opacity: 1;
+  }
+
+  .tecnologias-janela {
+    overflow: visible;
+  }
+
+  .tecnologias-janela.tecnologias-movimento .tecnologias-faixa {
+    width: 100%;
+    max-width: 100%;
+    animation: none;
+    transform: none !important;
+    will-change: auto;
+  }
+
+  .tecnologias-movimento .tecnologias-lista {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+}
+
+/* BARRAS OCULTAS Mantém os gestos, os botões e o teclado sem exibir as barras das duas faixas horizontais. */
+
+.tecnologias-janela::-webkit-scrollbar,
+.projetos-trilho::-webkit-scrollbar {
+  display: none;
+}

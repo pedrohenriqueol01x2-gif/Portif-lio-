@@ -1,0 +1,29 @@
+/* CARD CLICÁVEL Amplia o botão existente sobre o card inteiro sem criar outro controle ou cancelar os gestos nativos do trilho. */
+
+.js #lista-projetos .projeto-card {
+  position: relative;
+  isolation: isolate;
+}
+
+.js #lista-projetos .projeto-card .projeto-link {
+  position: static;
+}
+
+.js #lista-projetos .projeto-card .projeto-link::after {
+  position: absolute;
+  z-index: 1;
+  inset: -1px;
+  content: "";
+  cursor: pointer;
+}
+
+/* FOCO DO CARD Desenha o foco do único botão ao redor de toda a área que ele abre. */
+
+.js #lista-projetos .projeto-card .projeto-link:focus-visible {
+  outline: none;
+}
+
+.js #lista-projetos .projeto-card .projeto-link:focus-visible::after {
+  outline: 2px solid var(--accent-secondary);
+  outline-offset: 4px;
+}

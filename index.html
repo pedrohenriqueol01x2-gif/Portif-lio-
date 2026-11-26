@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<!-- CONFIGURAÇÕES DO DOCUMENTO Define metadados e carrega a grade Bootstrap, o CSS do site e o JavaScript. -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfólio de Pedro Henrique, estudante de Ciências da Computação: conhecimentos, projetos acadêmicos e contato.">
+  <meta name="theme-color" content="#080D10">
+  <title>Pedro Henrique · Portfólio</title>
+  <link rel="icon" href="img/favicon.ico?v=transparente" sizes="any">
+  <link rel="icon" href="img/favicon.svg?v=transparente" type="image/svg+xml">
+  <link rel="stylesheet" href="externo/bootstrap-grid.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/cursor.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <link rel="stylesheet" href="css/projetos-interacao.css">
+  <link rel="stylesheet" href="css/movimento.css">
+  <script src="js/script.js" defer></script>
+  <script src="js/cursor.js" defer></script>
+  <script src="js/movimento.js" defer></script>
+</head>
+<body>
+
+  <!-- PROGRESSO E ATALHO DE ACESSIBILIDADE A barra acompanha a leitura; o link seguinte permite pular diretamente ao conteúdo. -->
+  <div class="progresso-leitura" aria-hidden="true">
+    <span id="barra-progresso"></span>
+  </div>
+  <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- CABEÇALHO E NAVEGAÇÃO Reúne a marca, os links das seções e o botão que controla o menu no celular. -->
+  <header class="cabecalho" id="inicio">
+    <div class="container barra-navegacao">
+      <a class="marca" href="#inicio" aria-label="Pedro Henrique, início">
+        <span class="marca-simbolo" aria-hidden="true">ph.</span>
+        <span>Pedro Henrique</span>
+      </a>
+      <button class="menu-botao" id="menu-botao" type="button" aria-expanded="false" aria-controls="menu">Menu <span aria-hidden="true">☰</span></button>
+      <nav class="menu" id="menu" aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+    <!-- DIVISOR ANGULAR Desenha a linha do cabeçalho com SVG decorativo, usando as cores do CSS. -->
+    <svg class="linha-angular linha-angular-limite linha-angular-inferior" viewBox="0 0 1120 20" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 18H330L350 2H1120"/><path class="linha-destaque" d="M0 18H140"/><path class="linha-interacao" d="M350 2H540"/><path class="linha-complementar" d="M330 18L350 2"/></svg>
+  </header>
+  <main id="conteudo" tabindex="-1">
+
+    <!-- ABERTURA DO PORTFÓLIO Apresenta Pedro e as ações principais; data-revelar identifica os blocos com animação de entrada. -->
+    <section class="hero container" aria-labelledby="titulo-principal">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-8 hero-introducao" data-revelar>
+          <p class="eyebrow"><span class="hero-marcador" aria-hidden="true"></span> ESTUDANTE DE CIÊNCIAS DA COMPUTAÇÃO</p>
+          <h1 class="titulo-display" id="titulo-principal">Meu<br>portfólio<span class="texto-destaque">.</span></h1>
+          <p class="hero-descricao">Olá, eu sou <strong>Pedro Henrique.</strong> Sou estudante de Ciências da Computação e construo minha trajetória na tecnologia, uma linha de código por vez.</p>
+          <div class="hero-acoes">
+            <a class="botao botao-primario" href="#projetos">Conheça meus projetos</a>
+            <a class="botao botao-secundario" href="#sobre">Sobre Mim</a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- LINHA DA ABERTURA Separa a apresentação e a faixa de ferramentas com o mesmo traço angular do cabeçalho. -->
+      <svg class="linha-angular hero-divisor" viewBox="0 0 1120 20" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 18H760L780 2H1120"/><path class="linha-destaque" d="M0 18H140"/><path class="linha-interacao" d="M780 2H960"/><path class="linha-complementar" d="M760 18L780 2"/></svg>
+
+      <!-- MINHA BASE Lista as oito ferramentas com ícones coloridos locais; os links disponíveis levam aos respectivos projetos. -->
+      <div class="tecnologias">
+        <p class="tecnologias-legenda" id="titulo-base">MINHA BASE</p>
+        <div class="tecnologias-janela" tabindex="0" role="region" aria-labelledby="titulo-base">
+        <ul class="tecnologias-lista" aria-labelledby="titulo-base">
+          <li>
+            <a class="tecnologia-item" href="#projeto-portfolio" aria-label="Ver projeto de HTML: Portfólio pessoal">
+              <img class="logo-ferramenta" src="img/logos/coloridos/html.svg" width="28" height="28" alt="" aria-hidden="true" loading="lazy" decoding="async">
+              <span>HTML</span>
+              <span class="ferramenta-seta" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a class="tecnologia-item" href="#projeto-portfolio" aria-label="Ver projeto de CSS: Portfólio pessoal">
+              <img class="logo-ferramenta" src="img/logos/coloridos/css.svg" width="28" height="28" alt="" aria-hidden="true" loading="lazy" decoding="async">
+              <span>CSS</span>
+              <span class="ferramenta-seta" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a class="tecnologia-item" href="#projeto-portfolio" aria-label="Ver projeto de JavaScript: Portfólio pessoal">
+              <img class="logo-ferramenta" src="img/logos/coloridos/javascript.svg" width="28" height="28" alt="" aria-hidden="true" loading="lazy" decoding="async">
+              <span>JavaScript</span>
+              <span class="ferramenta-seta" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li class="tecnologia-item">
+            <img class="logo-ferramenta" src="img/logos/coloridos/python.svg" width="28" height="28" alt="" aria-hidden="true" loading="lazy" decoding="async">
+            <span>Python</span>
+          </li>
+          <li>
+            <a class="tecnologia-item" href="#projeto-figma" aria-label="Ver projeto de Figma: Interface Taxação">
+              <img class="logo-ferramenta" src="img/logos/coloridos/figma.svg" width="28" height="28" alt="" aria-hidden="true" loading="lazy" decoding="async">
+              <span>Figma</span>
+              <span class="ferramenta-seta" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a class="tecnologia-item" href="#projeto-somy" aria-label="Ver projeto de MySQL: Banco de dados da Loja Somy">
+              <img class="logo-ferramenta" src="img/logos/coloridos/mysql.svg" width="28" height="28" alt="" aria-hidden="true" loading="lazy" decoding="async">
+              <span>MySQL</span>
+              <span class="ferramenta-seta" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a class="tecnologia-item" href="#projeto-f1" aria-label="Ver projeto de BrModelo: Banco de dados da F1">
+              <img class="logo-ferramenta" src="img/logos/coloridos/brmodelo.webp" width="28" height="28" alt="" aria-hidden="true" loading="lazy" decoding="async">
+              <span>BrModelo</span>
+              <span class="ferramenta-seta" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li class="tecnologia-item">
+            <img class="logo-ferramenta" src="img/logos/coloridos/c.svg" width="28" height="28" alt="" aria-hidden="true" loading="lazy" decoding="async">
+            <span>C</span>
+          </li>
+        </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE PEDRO Destaca a foto à esquerda e reúne a trajetória e o convite pessoal na coluna da direita. -->
+    <section class="secao container" id="sobre" tabindex="-1" aria-labelledby="titulo-sobre">
+      <p class="eyebrow">01 — SOBRE MIM</p>
+      <div class="sobre-grade">
+        <div class="sobre-foto-coluna">
+          <!-- RETRATO AMPLIADO Preserva o enquadramento e usa os arquivos WebP responsivos locais. -->
+          <figure class="sobre-retrato" data-revelar>
+            <img src="img/fotos/pedro-henrique-640.webp" srcset="img/fotos/pedro-henrique-320.webp 320w, img/fotos/pedro-henrique-640.webp 640w" sizes="(max-width: 991px) calc(100vw - 40px), 450px" width="640" height="640" alt="Retrato em preto e branco de Pedro Henrique." loading="lazy" decoding="async">
+          </figure>
+        </div>
+        <div class="sobre-textos" data-revelar>
+          <h2 id="titulo-sobre">Curiosidade como ponto de partida.</h2>
+          <p class="sobre-identificacao">Pedro Henrique<br><span>Ciências da Computação · 2º semestre</span></p>
+          <!-- TRAJETÓRIA ACADÊMICA Apresenta o texto fornecido por Pedro em parágrafos de leitura. -->
+          <div class="sobre-biografia">
+            <p class="texto-leitura">Olá, sou Pedro Henrique, estudante de Ciência da Computação no Centro Universitário do Distrito Federal (UDF).</p>
+
+            <p class="texto-leitura">Tenho interesse por tecnologia, desenvolvimento de software, banco de dados e design de interfaces. Estou constantemente em busca de novos conhecimentos e do aprimoramento das minhas habilidades, explorando diferentes linguagens de programação, ferramentas e tecnologias.</p>
+
+            <p class="texto-leitura">Ao longo da minha formação acadêmica, venho desenvolvendo projetos que envolvem desenvolvimento web, modelagem de banco de dados e prototipação de interfaces, colocando em prática os conhecimentos adquiridos dentro e fora da sala de aula.</p>
+
+            <p class="texto-leitura">Busco transformar ideias em soluções funcionais, combinando criatividade, lógica e tecnologia. Meu objetivo é evoluir profissionalmente, enfrentar novos desafios e construir uma carreira sólida na área de Tecnologia da Informação.</p>
+
+            <p class="texto-leitura">Este portfólio representa minha trajetória, meus conhecimentos, meus projetos e minha evolução como futuro profissional da computação.</p>
+          </div>
+
+          <!-- ALÉM DA TECNOLOGIA Convida a conhecer o conteúdo pessoal e abre a primeira aba da outra página. -->
+          <div class="sobre-convite">
+            <h3>Explore meu universo além da tecnologia.</h3>
+            <p class="texto-leitura">Além da tecnologia e da programação, tenho outros interesses que fazem parte da minha personalidade. Nos momentos livres, gosto de explorar diferentes universos por meio de jogos, filmes e séries.</p>
+
+            <p class="texto-leitura">Criei um espaço dedicado a compartilhar esses interesses, reunindo alguns dos meus títulos favoritos para que você possa conhecer um pouco mais sobre mim além da minha trajetória acadêmica e profissional.</p>
+            <a class="botao botao-primario" href="sobre.html#hobbies">Explorar  universo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJETOS E ROLAGEM HORIZONTAL Organiza instruções, controles e quatro cards no trilho; seus IDs recebem os links das ferramentas. -->
+    <section class="secao secao-projetos" id="projetos" tabindex="-1" aria-labelledby="titulo-projetos">
+      <svg class="linha-angular linha-angular-limite linha-angular-superior" viewBox="0 0 1120 20" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 18H330L350 2H1120"/><path class="linha-destaque" d="M0 18H140"/><path class="linha-interacao" d="M350 2H540"/><path class="linha-complementar" d="M330 18L350 2"/></svg>
+      <div class="container">
+        <div class="cabecalho-secao" data-revelar>
+          <div>
+            <p class="eyebrow">02 — PROJETOS</p>
+            <h2 id="titulo-projetos">Aprendizados em forma de código.</h2>
+          </div>
+          <p class="nota-projetos">Projetos acadêmicos e este portfólio, dos dados às interfaces.</p>
+        </div>
+        <p class="instrucoes-projetos" id="instrucoes-projetos">Use a roda do mouse sobre os projetos para percorrê-los. Você também pode deslizar, usar os botões ou as setas esquerda e direita com o foco na lista.</p>
+
+        <!-- CONTROLES DOS PROJETOS O JavaScript ativa os botões e atualiza a posição anunciada e a barra de progresso horizontal. -->
+        <div class="projetos-controles" id="controles-projetos" role="group" aria-label="Navegação da lista de projetos" hidden>
+          <p class="posicao-projetos" id="posicao-projetos" aria-live="polite" aria-atomic="true">Projeto 1 de 4</p>
+          <button id="projetos-anterior" type="button" aria-controls="lista-projetos">Anterior</button>
+          <button id="projetos-proximo" type="button" aria-controls="lista-projetos">Próximo</button>
+        </div>
+        <div class="projetos-trilho" id="lista-projetos" role="region" tabindex="0" aria-labelledby="titulo-projetos" aria-describedby="instrucoes-projetos">
+          <div class="projeto-coluna" data-revelar>
+
+            <!-- PROJETO 1 — BANCO DE DADOS DA LOJA SOMY Mostra o banner conceitual, o resumo e as ferramentas; data-projeto aponta para a janela de detalhes. -->
+            <article class="projeto-card" id="projeto-somy" tabindex="-1">
+              <!-- BANNER DO PROJETO A ilustração conceitual representa o tema do trabalho; os detalhes reais aparecem no texto e na janela. -->
+              <div class="projeto-preview projeto-banner" aria-hidden="true">
+                <img src="img/projetos/somy-banner.webp" width="1200" height="400" alt="" loading="lazy" decoding="async">
+              </div>
+              <div class="projeto-conteudo">
+                <div class="projeto-meta">
+                  <span>01 / DADOS</span>
+                  <span class="selo">Acadêmico</span>
+                </div>
+                <h3>Banco de dados da Loja Somy</h3>
+                <p>Banco relacional com 12 tabelas para produtos, clientes, vendas, reposições e finanças de uma loja.</p>
+                <ul class="tags" aria-label="Ferramentas utilizadas no projeto Somy">
+                  <li>
+                    <img class="logo-ferramenta" src="img/logos/mysql.svg" width="28" height="28" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                    <span>MySQL</span>
+                  </li>
+                  <li>
+                    <img class="logo-ferramenta" src="img/logos/brmodelo-transparente.webp" width="28" height="28" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                    <span>BrModelo</span>
+                  </li>
+                </ul>
+                <button class="projeto-link" type="button" data-projeto="detalhe-somy" aria-haspopup="dialog" aria-controls="detalhe-somy" aria-label="Sobre o projeto Banco de dados da Loja Somy">Sobre o projeto <span aria-hidden="true">↗</span></button>
+              </div>
+            </article>
+          </div>
+          <div class="projeto-coluna" data-revelar>
+
+            <!-- PROJETO 2 — BANCO DE DADOS DA F1 Apresenta o banco de dados da Fórmula 1 e o botão que abre seus detalhes. -->
+            <article class="projeto-card" id="projeto-f1" tabindex="-1">
+              <!-- BANNER DO PROJETO A ilustração conceitual representa o tema do trabalho; os detalhes reais aparecem no texto e na janela. -->
+              <div class="projeto-preview projeto-banner" aria-hidden="true">
+                <img src="img/projetos/f1-banner.webp" width="1200" height="400" alt="" loading="lazy" decoding="async">
+              </div>
+              <div class="projeto-conteudo">
+                <div class="projeto-meta">
+                  <span>02 / DADOS</span>
+                  <span class="selo">Acadêmico</span>
+                </div>
+                <h3>Banco de dados da F1</h3>
+                <p>Banco relacional com cinco tabelas para países, equipes, pilotos, corridas e participações.</p>
+                <ul class="tags" aria-label="Ferramentas utilizadas no projeto F1">
+                  <li>
+                    <img class="logo-ferramenta" src="img/logos/mysql.svg" width="28" height="28" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                    <span>MySQL</span>
+                  </li>
+                  <li>
+                    <img class="logo-ferramenta" src="img/logos/brmodelo-transparente.webp" width="28" height="28" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                    <span>BrModelo</span>
+                  </li>
+                </ul>
+                <button class="projeto-link" type="button" data-projeto="detalhe-f1" aria-haspopup="dialog" aria-controls="detalhe-f1" aria-label="Sobre o projeto Banco de dados da F1">Sobre o projeto <span aria-hidden="true">↗</span></button>
+              </div>
+            </article>
+          </div>
+          <div class="projeto-coluna" data-revelar>
+
+            <!-- PROJETO 3 — INTERFACE FIGMA Apresenta a interface Taxação; o botão abre a janela com o arquivo incorporado. -->
+            <article class="projeto-card" id="projeto-figma" tabindex="-1">
+              <!-- BANNER DO PROJETO A ilustração conceitual representa o tema do trabalho; os detalhes reais aparecem no texto e na janela. -->
+              <div class="projeto-preview projeto-banner" aria-hidden="true">
+                <img src="img/projetos/figma-taxacao-banner.webp" width="1200" height="400" alt="" loading="lazy" decoding="async">
+              </div>
+              <div class="projeto-conteudo">
+                <div class="projeto-meta">
+                  <span>03 / DESIGN</span>
+                  <span class="selo">Acadêmico</span>
+                </div>
+                <h3>Interface Figma · Taxação</h3>
+                <p>Projeto de interface no Figma, com o arquivo Taxação incorporado para explorar o design.</p>
+                <ul class="tags" aria-label="Ferramenta utilizada no projeto de interface">
+                  <li>
+                    <img class="logo-ferramenta" src="img/logos/figma.svg" width="28" height="28" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                    <span>Figma</span>
+                  </li>
+                </ul>
+                <button class="projeto-link" type="button" data-projeto="detalhe-figma" aria-haspopup="dialog" aria-controls="detalhe-figma" aria-label="Ver interface do projeto Taxação">Ver interface <span aria-hidden="true">↗</span></button>
+              </div>
+            </article>
+          </div>
+          <div class="projeto-coluna" data-revelar>
+
+            <!-- PROJETO 4 — PORTFÓLIO PESSOAL Apresenta este próprio site e recebe os links relacionados a HTML, CSS e JavaScript. -->
+            <article class="projeto-card" id="projeto-portfolio" tabindex="-1">
+              <!-- BANNER DO PROJETO A ilustração conceitual representa o tema do trabalho; os detalhes reais aparecem no texto e na janela. -->
+              <div class="projeto-preview projeto-banner" aria-hidden="true">
+                <img src="img/projetos/portfolio-banner.webp" width="1200" height="400" alt="" loading="lazy" decoding="async">
+              </div>
+              <div class="projeto-conteudo">
+                <div class="projeto-meta">
+                  <span>04 / WEB</span>
+                  <span class="selo">Este site</span>
+                </div>
+                <h3>Portfólio pessoal</h3>
+                <p>O site que você está navegando: conteúdo em HTML, visual em CSS e interações com JavaScript.</p>
+                <ul class="tags" aria-label="Ferramentas utilizadas neste portfólio">
+                  <li>
+                    <img class="logo-ferramenta" src="img/logos/html.svg" width="28" height="28" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                    <span>HTML</span>
+                  </li>
+                  <li>
+                    <img class="logo-ferramenta" src="img/logos/css.svg" width="28" height="28" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                    <span>CSS</span>
+                  </li>
+                  <li>
+                    <img class="logo-ferramenta" src="img/logos/javascript.svg" width="28" height="28" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                    <span>JavaScript</span>
+                  </li>
+                </ul>
+                <button class="projeto-link" type="button" data-projeto="detalhe-portfolio" aria-haspopup="dialog" aria-controls="detalhe-portfolio" aria-label="Sobre o projeto Portfólio pessoal">Sobre o projeto <span aria-hidden="true">↗</span></button>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="progresso-projetos" aria-hidden="true">
+          <span id="barra-projetos"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO Convida à conversa e oferece o endereço de e-mail informado por Pedro. -->
+    <section class="secao container contato" id="contato" tabindex="-1" data-revelar aria-labelledby="titulo-contato">
+      <p class="eyebrow">03 — CONTATO</p>
+      <div class="contato-linha">
+        <div>
+          <h2 id="titulo-contato">Boas ideias começam<br>com uma conversa.</h2>
+          <p class="texto-leitura">Tem uma ideia, uma oportunidade ou algo para compartilhar? Vamos conversar.</p>
+        </div>
+        <span class="contato-seta" aria-hidden="true">↗</span>
+      </div>
+      <a class="contato-email" href="mailto:pedrohenriqueol01x2@gmail.com">pedrohenriqueol01x2@gmail.com <span aria-hidden="true">↗</span></a>
+
+      <!-- REDES SOCIAIS Oferece acesso aos perfis confirmados de Pedro em uma nova aba. -->
+      <div class="contato-redes" role="group" aria-label="Redes sociais de Pedro Henrique">
+        <a class="botao botao-primario" id="contato-github" href="https://github.com/pedrohenriqueol01x2-gif" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Pedro Henrique (abre em nova aba)">GitHub</a>
+        <a class="botao botao-primario" id="contato-linkedin" href="https://www.linkedin.com/in/pedro-henrique-1b2b9b3a8/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Pedro Henrique (abre em nova aba)">LinkedIn</a>
+      </div>
+
+      <!-- LOCALIZAÇÃO ACADÊMICA Exibe endereço, rota e mapa da UDF; a incorporação externa precisa de internet. -->
+      <div class="localizacao">
+        <div class="localizacao-info">
+          <p class="eyebrow">LOCALIZAÇÃO ACADÊMICA</p>
+          <h3>UDF · Sede Brasília</h3>
+          <p>Centro Universitário do Distrito Federal</p>
+          <address>SEPS — Quadra 704/904 — Conjunto A<br>Asa Sul, Brasília — DF<br>CEP 70390-045</address>
+          <a class="link-simples" href="https://www.google.com/maps/dir/?api=1&amp;destination=-15.8026769%2C-47.8994031" target="_blank" rel="noopener noreferrer">Traçar rota para a UDF <span aria-hidden="true">↗</span></a>
+        </div>
+        <iframe class="mapa-udf" src="https://maps.google.com/maps?q=-15.8026769%2C-47.8994031&amp;z=16&amp;output=embed" title="Mapa da UDF — Campus Sede, Brasília" width="640" height="320" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+    </section>
+  </main>
+
+  <!-- RODAPÉ Mostra a assinatura e o retorno ao topo; o JavaScript atualiza o span de ID ano. -->
+  <footer class="rodape">
+    <svg class="linha-angular linha-angular-limite linha-angular-superior" viewBox="0 0 1120 20" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 18H760L780 2H1120"/><path class="linha-destaque" d="M0 18H140"/><path class="linha-interacao" d="M780 2H960"/><path class="linha-complementar" d="M760 18L780 2"/></svg>
+    <div class="container rodape-linha">
+      <p>© <span id="ano">2026</span> Pedro Henrique. Feito com muitos Monsters e algumas linhas de código.</p>
+      <a class="link-simples" href="#inicio">Voltar ao topo <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <!-- DETALHES — LOJA SOMY A janela nativa reúne o escopo e o download da estrutura SQL; data-fechar identifica o botão de fechamento. -->
+  <dialog class="janela-projeto" id="detalhe-somy" aria-labelledby="titulo-somy">
+    <button class="fechar-janela" type="button" data-fechar aria-label="Fechar detalhes do projeto Somy">×</button>
+    <p class="eyebrow">01 — BANCO DE DADOS</p>
+    <h2 id="titulo-somy">Banco de dados da Loja Somy</h2>
+    <p>Projeto acadêmico de Pedro Henrique para organizar informações de uma loja, utilizando BrModelo na modelagem dos dados e MySQL no banco de dados.</p>
+    <h3>O que o script apresenta</h3>
+    <ul class="lista-escopo">
+      <li>12 tabelas e 12 chaves estrangeiras para relacionar produtos, pessoas, vendas e movimentações da loja.</li>
+      <li>Consultas com JOIN, agrupamentos e cálculos de soma, média, mínimo e máximo.</li>
+      <li>Trigger de verificação de disponibilidade de estoque antes de registrar uma venda.</li>
+      <li>Procedure para consultar produtos com estoque abaixo de um limite informado.</li>
+    </ul>
+    <h3>Ferramentas utilizadas</h3>
+    <ul class="tags ferramentas-detalhe" aria-label="Ferramentas utilizadas">
+      <li>
+        <img class="logo-ferramenta" src="img/logos/mysql.svg" width="28" height="28" alt="" aria-hidden="true" loading="lazy" decoding="async">
+        <span>MySQL</span>
+      </li>
+      <li>
+        <img class="logo-ferramenta" src="img/logos/brmodelo-transparente.webp" width="28" height="28" alt="" aria-hidden="true" loading="lazy" decoding="async">
+        <span>BrModelo</span>
+      </li>
+    </ul>
+    <a class="botao botao-primario arquivo-projeto" href="projetos/somy-estrutura.sql" download>Baixar estrutura SQL <span aria-hidden="true">↓</span></a>
+    <p class="nota-ilustracao">A miniatura é ilustrativa. O download reúne a estrutura das tabelas, sem registros de exemplo. A análise do SQL foi estática, sem execução em MySQL.</p>
+  </dialog>
+
+  <!-- DETALHES — FÓRMULA 1 Explica o escopo do banco e disponibiliza sua estrutura SQL, sem registros de exemplo. -->
+  <dialog class="janela-projeto" id="detalhe-f1" aria-labelledby="titulo-f1">
+    <button class="fechar-janela" type="button" data-fechar aria-label="Fechar detalhes do projeto F1">×</button>
+    <p class="eyebrow">02 — BANCO DE DADOS</p>
+    <h2 id="titulo-f1">Banco de dados da F1</h2>
+    <p>Projeto acadêmico de Pedro Henrique sobre o universo da Fórmula 1, utilizando BrModelo na modelagem dos dados e MySQL no banco de dados.</p>
+    <h3>O que o script apresenta</h3>
+    <ul class="lista-escopo">
+      <li>Cinco tabelas: países, equipes, pilotos, corridas e participações.</li>
+      <li>Cinco chaves estrangeiras para relacionar pilotos a países e equipes, corridas a países e participações a pilotos e corridas.</li>
+      <li>Consultas com JOIN, filtros, ordenação e cálculo de médias em exercícios acadêmicos.</li>
+    </ul>
+    <h3>Ferramentas utilizadas</h3>
+    <ul class="tags ferramentas-detalhe" aria-label="Ferramentas utilizadas">
+      <li>
+        <img class="logo-ferramenta" src="img/logos/mysql.svg" width="28" height="28" alt="" aria-hidden="true" loading="lazy" decoding="async">
+        <span>MySQL</span>
+      </li>
+      <li>
+        <img class="logo-ferramenta" src="img/logos/brmodelo-transparente.webp" width="28" height="28" alt="" aria-hidden="true" loading="lazy" decoding="async">
+        <span>BrModelo</span>
+      </li>
+    </ul>
+    <a class="botao botao-primario arquivo-projeto" href="projetos/f1-estrutura.sql" download>Baixar estrutura SQL <span aria-hidden="true">↓</span></a>
+    <p class="nota-ilustracao">A miniatura é ilustrativa. O download reúne a estrutura das tabelas, sem registros de exemplo. A análise do SQL foi estática, sem execução em MySQL.</p>
+  </dialog>
+
+  <!-- DETALHES — INTERFACE TAXAÇÃO Incorpora o arquivo do Figma e oferece um link direto; a visualização depende das permissões do arquivo. -->
+  <dialog class="janela-projeto janela-figma" id="detalhe-figma" aria-labelledby="titulo-figma">
+    <button class="fechar-janela" type="button" data-fechar aria-label="Fechar detalhes da Interface Figma">×</button>
+    <p class="eyebrow">03 — INTERFACE & DESIGN</p>
+    <h2 id="titulo-figma">Interface Figma · Taxação</h2>
+    <p>Projeto acadêmico de interface apresentado por Pedro Henrique no arquivo Taxação, do Figma.</p>
+    <h3>Ferramentas utilizadas</h3>
+    <ul class="tags ferramentas-detalhe" aria-label="Ferramentas utilizadas">
+      <li>
+        <img class="logo-ferramenta" src="img/logos/figma.svg" width="28" height="28" alt="" aria-hidden="true" loading="lazy" decoding="async">
+        <span>Figma</span>
+      </li>
+    </ul>
+    <iframe class="figma-embed" src="https://embed.figma.com/design/L1ZC3oZXaYXHGhraHazLpD/Taxa%C3%A7%C3%A3o?node-id=0-1&amp;embed-host=share" title="Interface Taxação de Pedro Henrique no Figma" width="800" height="450" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <a class="link-simples" href="https://www.figma.com/design/L1ZC3oZXaYXHGhraHazLpD/Taxa%C3%A7%C3%A3o?node-id=0-1" target="_blank" rel="noopener noreferrer">Abrir arquivo no Figma <span aria-hidden="true">↗</span></a>
+    <p class="nota-ilustracao">A miniatura do card é ilustrativa. A visualização acima carrega o arquivo do Figma e depende das permissões de acesso dele.</p>
+  </dialog>
+
+  <!-- DETALHES — PORTFÓLIO Explica as responsabilidades de HTML, CSS e JavaScript neste site. -->
+  <dialog class="janela-projeto" id="detalhe-portfolio" aria-labelledby="titulo-portfolio">
+    <button class="fechar-janela" type="button" data-fechar aria-label="Fechar detalhes do portfólio pessoal">×</button>
+    <p class="eyebrow">04 — DESENVOLVIMENTO WEB</p>
+    <h2 id="titulo-portfolio">Portfólio pessoal</h2>
+    <p>Este é o próprio site que você está navegando. Ele reúne apresentação, conhecimentos, projetos acadêmicos e contato em uma página responsiva.</p>
+    <h3>Uma função para cada tecnologia</h3>
+    <p>O HTML organiza o conteúdo. O CSS define as cores, a tipografia e a adaptação às telas. O JavaScript controla o menu móvel, as janelas de projetos e o ano do rodapé.</p>
+    <h3>Ferramentas utilizadas</h3>
+    <ul class="tags ferramentas-detalhe" aria-label="Tecnologias deste portfólio">
+      <li>
+        <img class="logo-ferramenta" src="img/logos/html.svg" width="28" height="28" alt="" aria-hidden="true" loading="lazy" decoding="async">
+        <span>HTML</span>
+      </li>
+      <li>
+        <img class="logo-ferramenta" src="img/logos/css.svg" width="28" height="28" alt="" aria-hidden="true" loading="lazy" decoding="async">
+        <span>CSS</span>
+      </li>
+      <li>
+        <img class="logo-ferramenta" src="img/logos/javascript.svg" width="28" height="28" alt="" aria-hidden="true" loading="lazy" decoding="async">
+        <span>JavaScript</span>
+      </li>
+    </ul>
+    <p class="nota-ilustracao">O código autoral é comentado para apoiar o estudo e a apresentação acadêmica.</p>
+  </dialog>
+
+  <!-- AVISO SEM JAVASCRIPT Informa a limitação das janelas quando o script está desativado. -->
+  <noscript>
+    <p class="aviso-sem-js">O conteúdo pode ser lido normalmente. Ative o JavaScript para usar a roda do mouse na lista e abrir os detalhes dos projetos.</p>
+  </noscript>
+</body>
+</html>

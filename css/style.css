@@ -1,0 +1,1276 @@
+/* FONTE LOCAL Carrega a Inter dos arquivos do projeto, sem depender de uma fonte externa. */
+
+@font-face {
+  font-family: "Inter";
+  src: url("../externo/inter-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+/* VISIBILIDADE DOS COMPONENTES Respeita o atributo hidden usado nos controles que o JavaScript ainda não ativou. */
+
+[hidden] {
+  display: none !important;
+}
+
+/* DESIGN SYSTEM Centraliza as cores e os espaçamentos reutilizados em todo o portfólio. */
+
+:root {
+  --bg-primary: #080D10;
+  --bg-surface: #122128;
+  --surface-soft: var(--bg-surface);
+  --border-subtle: #344B52;
+  --text-primary: #F1F3F4;
+  --text-secondary: #A5B8BF;
+  --accent-primary: #FFEB00;
+  --accent-secondary: #00E5F5;
+  --accent-tertiary: #FF389B;
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-5: 48px;
+  --space-section: 96px;
+}
+
+/* BASE DA PÁGINA Define o cálculo das medidas, a leitura do documento e a aparência básica de links e botões. */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 32px;
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+a {
+  color: var(--accent-secondary);
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+button, a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:disabled {
+  cursor: default;
+}
+
+/* TIPOGRAFIA E FOCO Organiza a hierarquia dos textos e mantém um contorno visível para a navegação pelo teclado. */
+
+a:focus-visible, button:focus-visible {
+  outline: 2px solid var(--accent-secondary);
+  outline-offset: 5px;
+}
+
+::selection {
+  background: var(--accent-tertiary);
+  color: var(--bg-primary);
+}
+
+h1, h2, h3, p {
+  margin-top: 0;
+}
+
+h1 {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+  margin-bottom: var(--space-3);
+}
+
+h3 {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+  margin-bottom: var(--space-1);
+}
+
+.container {
+  max-width: 1168px;
+  padding-right: 24px;
+  padding-left: 24px;
+}
+
+/* EFEITOS DE ROLAGEM Prepara o progresso de leitura e as entradas ativadas pelo JavaScript; o conteúdo fica visível por padrão. */
+
+.progresso-leitura {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 8px;
+  background: var(--border-subtle);
+  pointer-events: none;
+  z-index: 30;
+}
+
+#barra-progresso {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--accent-secondary);
+  box-shadow: 0 0 12px rgb(0 229 245 / 20%);
+  transform: scaleX(0);
+  transform-origin: left;
+}
+
+.entrada-ativa {
+  animation: entrada-suave 0.85s cubic-bezier(.16, 1, .3, 1) var(--atraso-entrada, 0s) both;
+}
+
+.projeto-coluna[data-revelar]:nth-child(even) {
+  --atraso-entrada: 0.14s;
+}
+
+.entrada-ativa:focus-within {
+  animation: none;
+}
+
+@keyframes entrada-suave {
+  from {
+    opacity: 0;
+    transform: translateY(56px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+
+}
+
+/* ATALHO DE TECLADO Mostra o link de pular ao conteúdo quando ele recebe foco. */
+
+.pular-conteudo {
+  position: fixed;
+  top: -100px;
+  left: 16px;
+  z-index: 20;
+  padding: 12px 16px;
+  background: var(--text-primary);
+  color: var(--bg-primary);
+}
+
+.pular-conteudo:focus {
+  top: 16px;
+}
+
+/* CABEÇALHO E NAVEGAÇÃO Alinha a marca e os links; as adaptações do menu móvel aparecem nas regras responsivas. */
+
+.cabecalho {
+  position: relative;
+}
+
+.barra-navegacao {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 100px;
+  gap: 24px;
+}
+
+.marca {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--text-primary);
+}
+
+.marca-simbolo {
+  padding-right: 18px;
+  border-right: 1px solid var(--text-secondary);
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: -0.06em;
+  color: var(--accent-primary);
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.menu a {
+  padding: 12px 0;
+  color: var(--text-primary);
+}
+
+.menu a:hover, .link-simples:hover {
+  color: var(--accent-secondary);
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+.menu-botao {
+  display: none;
+}
+
+/* LINHAS ANGULARES Usa traços SVG responsivos para separar as áreas sem acrescentar imagens ou alterar as cores do site. */
+
+.linha-angular {
+  display: block;
+  width: 100%;
+  height: 20px;
+  fill: none;
+  color: var(--border-subtle);
+  pointer-events: none;
+}
+
+.linha-angular path {
+  stroke: currentColor;
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+
+/* ACENTOS DOS DIVISORES Usa amarelo, ciano e rosa em pequenos trechos das linhas angulares. */
+
+.linha-destaque {
+  color: var(--accent-primary);
+}
+
+.linha-interacao {
+  color: var(--accent-secondary);
+}
+
+.linha-complementar {
+  color: var(--accent-tertiary);
+}
+
+.linha-angular-limite {
+  position: absolute;
+  left: 50%;
+  width: calc(100% - 48px);
+  max-width: 1120px;
+  transform: translateX(-50%);
+}
+
+.linha-angular-superior {
+  top: 0;
+}
+
+.linha-angular-inferior {
+  bottom: 0;
+}
+
+/* ABERTURA DO PORTFÓLIO Destaca o título à esquerda e oferece os caminhos para os projetos e a apresentação pessoal. */
+
+.hero {
+  padding-top: 72px;
+}
+
+.hero-introducao {
+  min-width: 0;
+}
+
+.hero .eyebrow {
+  font-size: 14px;
+  letter-spacing: 0.08em;
+}
+
+.hero-marcador {
+  width: 5px;
+  height: 18px;
+  flex-shrink: 0;
+  background: var(--accent-tertiary);
+}
+
+.hero .titulo-display {
+  font-size: clamp(3rem, 7.3vw, 6rem);
+  line-height: 1.02;
+  letter-spacing: -0.05em;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+  margin-bottom: var(--space-3);
+}
+
+.titulo-display {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  margin-bottom: var(--space-3);
+}
+
+.texto-destaque {
+  color: var(--accent-primary);
+}
+
+.hero-descricao {
+  max-width: 48ch;
+  margin-bottom: var(--space-4);
+}
+
+.hero-descricao strong {
+  font-weight: 600;
+}
+
+.hero-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+
+
+.hero-divisor {
+  margin-top: 56px;
+}
+
+.link-simples {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 44px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* FERRAMENTAS E LOGOS Organiza a lista Minha Base, os links para projetos e a apresentação das marcas locais. */
+
+.tecnologias {
+  display: grid;
+  grid-template-columns: 100px minmax(0, 1fr);
+  align-items: center;
+  gap: 16px;
+  padding: 12px 0;
+  margin-top: 0;
+}
+
+.tecnologias-legenda {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--text-secondary);
+}
+
+.tecnologias-lista {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 8px 16px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.tecnologia-item {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  gap: 10px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.tecnologia-item[href] {
+  gap: 4px;
+}
+
+.tecnologia-item[href] .logo-ferramenta {
+  width: 20px;
+  height: 20px;
+}
+
+.tecnologia-item[href] .ferramenta-seta {
+  font-size: 10px;
+}
+
+.tecnologia-item[href]:hover {
+  background: var(--surface-soft);
+}
+
+.tecnologia-item[href]:hover > span:first-of-type {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.ferramenta-seta {
+  margin-left: auto;
+  align-self: center;
+  font-size: 12px;
+  flex-shrink: 0;
+}
+
+.logo-ferramenta {
+  display: block;
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* SEÇÕES E SOBRE MIM Alinha o retrato ampliado à esquerda e organiza os textos completos na coluna da direita. */
+
+.secao {
+  padding-top: var(--space-section);
+  padding-bottom: var(--space-section);
+}
+
+.texto-leitura {
+  max-width: 54ch;
+  margin-bottom: var(--space-3);
+}
+
+.sobre-grade {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  align-items: start;
+  gap: 64px;
+}
+
+.sobre-foto-coluna,
+.sobre-textos {
+  min-width: 0;
+}
+
+.sobre-retrato {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+}
+
+.sobre-retrato img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%;
+}
+
+.sobre-textos .texto-leitura {
+  max-width: none;
+}
+
+.sobre-biografia p:last-child {
+  margin-bottom: 0;
+}
+
+.sobre-identificacao {
+  margin: 0 0 24px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.sobre-identificacao span {
+  font-weight: 400;
+  color: var(--text-secondary);
+}
+
+/* CONVITE PARA A PÁGINA PESSOAL Separa o convite dos parágrafos acadêmicos e abre a apresentação dos interesses pessoais. */
+
+.sobre-convite {
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.sobre-convite h3 {
+  margin-bottom: 12px;
+}
+
+.sobre-convite .texto-leitura {
+  margin-bottom: 20px;
+}
+
+/* PROJETOS E NAVEGAÇÃO HORIZONTAL Define o trilho nativo, seus controles, os indicadores de progresso e o destaque do projeto em foco. */
+
+.secao-projetos {
+  position: relative;
+  background: var(--bg-primary);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.cabecalho-secao {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 32px;
+  margin-bottom: var(--space-5);
+}
+
+.cabecalho-secao h2 {
+  margin-bottom: 0;
+}
+
+.nota-projetos {
+  max-width: 27ch;
+  margin: 0;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.instrucoes-projetos {
+  max-width: 70ch;
+  margin-bottom: 16px;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.projetos-controles {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.posicao-projetos {
+  margin: 0 auto 0 0;
+  align-self: center;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.projetos-controles button {
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 1px solid var(--text-secondary);
+  background: transparent;
+  color: var(--text-primary);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.projetos-controles button:hover {
+  background: var(--surface-soft);
+}
+
+.projetos-controles button[aria-disabled="true"] {
+  border-color: var(--border-subtle);
+  color: var(--text-primary);
+  cursor: default;
+}
+
+.projetos-trilho {
+  display: flex;
+  gap: 24px;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  padding: 10px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: none;
+  scroll-padding-inline: 10px;
+  scrollbar-width: none;
+  scrollbar-color: var(--text-secondary) var(--bg-primary);
+}
+
+.projeto-coluna {
+  display: flex;
+  flex: 0 0 43%;
+  min-width: 0;
+}
+
+.projetos-trilho .projeto-card {
+  width: 100%;
+}
+
+.js .projeto-coluna .projeto-card {
+  transform: scale(.96);
+  transition: transform .35s ease, border-color .35s ease, box-shadow .35s ease;
+}
+
+.js .projeto-coluna.projeto-em-foco .projeto-card, .js .projeto-coluna:focus-within .projeto-card, .js .projeto-coluna .projeto-card:target {
+  transform: scale(1);
+  border-color: var(--accent-secondary);
+  box-shadow: 0 0 8px rgb(0 229 245 / 16%);
+}
+
+.js .projeto-coluna:focus-within .projeto-card, .js .projeto-coluna .projeto-card:target {
+  transform: none;
+  transition: none;
+}
+
+.progresso-projetos {
+  height: 6px;
+  margin-top: 16px;
+  background: var(--border-subtle);
+}
+
+#barra-projetos {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--accent-secondary);
+  transform: scaleX(0);
+  transform-origin: left;
+}
+
+.projetos-trilho:focus-visible, .projetos-controles button:focus-visible {
+  outline: 2px solid var(--accent-secondary);
+  outline-offset: 4px;
+}
+
+.projeto-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+}
+
+.projeto-card[id] {
+  scroll-margin-top: 24px;
+}
+
+.projeto-card:target, .projeto-card:focus-visible {
+  outline: 2px solid var(--accent-secondary);
+  outline-offset: 4px;
+}
+
+/* BANNERS DOS PROJETOS Exibe as ilustrações conceituais coloridas locais na largura de cada card. */
+
+.projeto-preview {
+  height: 160px;
+  overflow: hidden;
+  background: var(--surface-soft);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+#projetos .projeto-banner {
+  display: block;
+  padding: 0;
+}
+
+#projetos .projeto-banner img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* CONTEÚDO DOS CARDS Agrupa descrições, etiquetas de ferramentas e ações dos projetos com estilos reutilizáveis. */
+
+.projeto-conteudo {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  padding: var(--space-3);
+}
+
+.projeto-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  letter-spacing: 0.02em;
+  margin-bottom: 16px;
+  color: var(--text-secondary);
+}
+
+.selo {
+  padding: 3px 7px;
+  border: 1px solid var(--border-subtle);
+  font-size: inherit;
+}
+
+.projeto-conteudo > p {
+  font-size: inherit;
+  margin-bottom: 20px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  list-style: none;
+  padding: 0;
+  margin: auto 0 24px;
+}
+
+.tags li {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 7px;
+  background: var(--bg-primary);
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.projeto-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 44px;
+  border: 0;
+  border-top: 1px solid var(--border-subtle);
+  background: transparent;
+  padding: 16px 0 0;
+  text-align: left;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--accent-secondary);
+}
+
+.projeto-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* PROJETOS COMPACTOS Reduz os espaços entre os conteúdos, mantendo textos, controles e largura dos cards. */
+
+#projetos {
+  padding-top: 56px;
+  padding-bottom: 56px;
+}
+
+#projetos .cabecalho-secao {
+  margin-bottom: 24px;
+}
+
+#projetos .cabecalho-secao .eyebrow {
+  margin-bottom: 12px;
+}
+
+#projetos .instrucoes-projetos {
+  margin-bottom: 12px;
+}
+
+#projetos .projetos-controles {
+  margin-bottom: 16px;
+}
+
+#projetos .projetos-trilho {
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+#projetos .progresso-projetos {
+  margin-top: 12px;
+}
+
+#projetos .projeto-conteudo {
+  padding: 20px;
+}
+
+#projetos .projeto-meta {
+  margin-bottom: 12px;
+}
+
+#projetos .projeto-conteudo > p {
+  margin-bottom: 16px;
+}
+
+#projetos .tags {
+  margin-bottom: 16px;
+}
+
+/* CONTATO E RODAPÉ Apresenta o convite de contato, o e-mail, a assinatura e o retorno ao topo. */
+
+.contato-linha {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.contato h2 {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.contato-seta {
+  font-size: 100px;
+  font-weight: 400;
+  line-height: 1;
+  color: var(--text-secondary);
+}
+
+.contato-exemplo {
+  font-size: 13px;
+  margin-top: 16px;
+  margin-bottom: 8px;
+  color: var(--text-secondary);
+}
+
+.contato-email {
+  display: inline-flex;
+  align-items: center;
+  gap: 24px;
+  font-size: 20px;
+  border-bottom: 1px solid var(--text-secondary);
+  padding-bottom: 8px;
+  overflow-wrap: anywhere;
+}
+
+.contato-email:hover {
+  border-color: var(--accent-secondary);
+}
+
+/* REDES DE CONTATO Organiza os links sociais com os mesmos botões e permite que quebrem de linha no celular. */
+
+.contato-redes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.rodape {
+  position: relative;
+}
+
+.rodape-linha {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  padding-top: 40px;
+  padding-bottom: 24px;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.rodape p {
+  margin-bottom: 0;
+}
+
+/* JANELAS DE DETALHES Estiliza os dialogs nativos, seu fechamento, o arquivo Figma e os links de download. */
+
+.janela-projeto {
+  width: min(560px, calc(100% - 32px));
+  max-height: calc(100% - 48px);
+  padding: 40px;
+  border: 1px solid var(--text-secondary);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font: inherit;
+}
+
+.janela-figma {
+  width: min(1000px, calc(100% - 32px));
+}
+
+.figma-embed {
+  display: block;
+  width: 100%;
+  height: 450px;
+  margin-top: 24px;
+  border: 1px solid var(--border-subtle);
+  background: var(--surface-soft);
+}
+
+.janela-projeto::backdrop {
+  background: rgb(8 13 16 / 90%);
+}
+
+.janela-projeto .eyebrow {
+  padding-right: 32px;
+}
+
+.janela-projeto h3 {
+  margin-top: 24px;
+}
+
+.fechar-janela {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--text-secondary);
+  background: transparent;
+  font-size: 24px;
+}
+
+.fechar-janela:hover {
+  background: var(--surface-soft);
+}
+
+.lista-escopo {
+  padding-left: 20px;
+  margin-bottom: 24px;
+}
+
+.lista-escopo li {
+  margin-bottom: 8px;
+}
+
+.arquivo-projeto {
+  margin-top: 24px;
+}
+
+.nota-ilustracao {
+  margin-bottom: 0;
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-subtle);
+  font-size: 13px;
+}
+
+.aviso-sem-js {
+  max-width: 70ch;
+  padding: 24px;
+  margin: auto;
+}
+
+.tags .logo-ferramenta {
+  width: 16px;
+  height: 16px;
+}
+
+.ferramentas-detalhe {
+  margin: 0;
+}
+
+/* LOCALIZAÇÃO E MAPA Organiza o endereço da UDF e exibe o mapa incorporado com suas cores originais. */
+
+.localizacao {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  align-items: center;
+  gap: 32px;
+  margin-top: 48px;
+  padding-top: 40px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.localizacao-info p, .localizacao-info address {
+  font-size: 13px;
+  font-style: normal;
+  margin-bottom: 16px;
+}
+
+.mapa-udf {
+  display: block;
+  width: 100%;
+  height: 320px;
+  border: 1px solid var(--border-subtle);
+  background: var(--surface-soft);
+}
+
+/* RETRATO DURANTE A LEITURA Mantém a foto à vista somente quando a tela comporta sua altura sem cortes de navegação. */
+
+@media (min-width: 992px) and (min-height: 720px) {
+  .sobre-foto-coluna {
+    position: sticky;
+    top: 32px;
+  }
+}
+
+/* RESPONSIVIDADE Ajusta cards, grade, menu, fonte e espaçamentos em telas intermediárias, celulares e larguras estreitas. */
+
+@media (max-width: 1119.98px) {
+  .tecnologias-lista {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 991.98px) {
+  .sobre-grade {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .sobre-retrato {
+    max-width: 480px;
+    aspect-ratio: 1 / 1;
+    margin-inline: auto;
+  }
+
+  .sobre-textos {
+    width: 100%;
+    max-width: 70ch;
+    margin-inline: auto;
+  }
+
+  .projeto-coluna {
+    flex-basis: 62%;
+  }
+
+  .tecnologias {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .hero {
+    padding-top: 56px;
+  }
+
+  .hero-divisor {
+    margin-top: 40px;
+  }
+
+  .cabecalho-secao {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .nota-projetos {
+    max-width: 54ch;
+  }
+
+}
+
+@media (max-width: 767.98px) {
+  .posicao-projetos {
+    flex-basis: 100%;
+    font-size: 12px;
+  }
+
+  .hero > .row.g-5 {
+    --bs-gutter-x: 40px;
+  }
+
+  .projeto-coluna {
+    flex-basis: 88%;
+  }
+
+  .instrucoes-projetos, .projetos-controles button {
+    font-size: 12px;
+  }
+
+  .figma-embed {
+    height: 360px;
+  }
+
+
+
+  .sobre-identificacao {
+    font-size: 12px;
+  }
+
+  .tecnologias-lista {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tecnologias-legenda, .tecnologia-item {
+    font-size: 12px;
+  }
+
+  .localizacao {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .projeto-meta, .tags li, .contato-exemplo, .rodape-linha, .nota-ilustracao, .link-simples, .projeto-link {
+    font-size: 12px;
+  }
+
+  :root {
+    --space-section: 64px;
+  }
+
+  body {
+    font-size: 15px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+
+  h3 {
+    font-size: 16px;
+  }
+
+  .container {
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+
+  .barra-navegacao {
+    min-height: 80px;
+    flex-wrap: wrap;
+    gap: 0;
+  }
+
+  .marca {
+    gap: 10px;
+    font-size: 17px;
+  }
+
+  .marca-simbolo {
+    padding-right: 10px;
+    font-size: 28px;
+  }
+
+  .linha-angular {
+    height: 14px;
+  }
+
+  .linha-angular-limite {
+    width: calc(100% - 40px);
+  }
+
+  .menu {
+    width: 100%;
+    align-items: stretch;
+    flex-direction: column;
+    gap: 4px;
+    padding-bottom: 20px;
+  }
+
+  .js .menu {
+    display: none;
+  }
+
+  .js .menu.aberto {
+    display: flex;
+  }
+
+  .js .menu-botao {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 44px;
+    padding: 8px 12px;
+    border: 1px solid var(--text-secondary);
+    background: transparent;
+    font-size: 12px;
+  }
+
+  .eyebrow {
+    font-size: 12px;
+  }
+
+  .titulo-display {
+    font-size: 32px;
+  }
+
+  .hero {
+    padding-top: 48px;
+  }
+
+  .hero-acoes {
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .hero .eyebrow {
+    font-size: 12px;
+    letter-spacing: 0.03em;
+  }
+
+
+  .cabecalho-secao {
+    margin-bottom: 32px;
+  }
+
+  #projetos {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+
+  #projetos .projeto-preview {
+    height: 140px;
+  }
+
+  #projetos .projeto-conteudo {
+    padding: 16px;
+  }
+
+  .contato h2 {
+    font-size: 28px;
+  }
+
+  .contato-seta {
+    font-size: 64px;
+  }
+
+  .contato-email {
+    font-size: 17px;
+    gap: 12px;
+  }
+
+  .rodape-linha {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .janela-projeto {
+    padding: 32px 24px;
+  }
+
+}
+
+@media (max-width: 479.98px) {
+  .hero-acoes .botao {
+    width: 100%;
+  }
+
+
+
+}
+
+/* MOVIMENTO REDUZIDO Desativa entradas, deslocamentos e transições para respeitar a preferência do visitante. */
+
+@media (prefers-reduced-motion: reduce) {
+  .js .projetos-trilho .projeto-coluna .projeto-card {
+    transform: none;
+    transition: none;
+  }
+
+  .projetos-trilho {
+    scroll-behavior: auto;
+  }
+
+  .entrada-ativa {
+    animation: none;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+
+}

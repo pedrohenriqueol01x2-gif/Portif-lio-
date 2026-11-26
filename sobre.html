@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<!-- CONFIGURAÇÕES DA PÁGINA Carrega a identidade visual compartilhada e os arquivos exclusivos desta apresentação pessoal. -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Além do código: conheça os jogos, filmes, séries e universos favoritos de Pedro Henrique, com ranking pessoal e biblioteca de cinema.">
+  <meta name="theme-color" content="#080D10">
+  <title>Mais sobre mim · Pedro Henrique</title>
+  <link rel="icon" href="img/favicon.ico?v=transparente" sizes="any">
+  <link rel="icon" href="img/favicon.svg?v=transparente" type="image/svg+xml">
+  <link rel="stylesheet" href="externo/bootstrap-grid.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/sobre.css">
+  <link rel="stylesheet" href="css/cinema.css">
+  <link rel="stylesheet" href="css/cursor.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <link rel="stylesheet" href="css/movimento.css">
+  <script src="js/sobre.js" defer></script>
+  <script src="js/cinema-dados.js" defer></script>
+  <script src="js/cinema.js" defer></script>
+  <script src="js/series-dados.js" defer></script>
+  <script src="js/series.js" defer></script>
+  <script src="js/jogos-dados.js" defer></script>
+  <script src="js/jogos.js" defer></script>
+  <script src="js/cursor.js" defer></script>
+  <script src="js/movimento.js" defer></script>
+</head>
+<body>
+  <a class="pular-conteudo" href="#conteudo-pessoal">Pular para o conteúdo</a>
+
+  <!-- CABEÇALHO E NAVEGAÇÃO Mantém a marca do portfólio e oferece links de volta às seções da página principal. -->
+  <header class="cabecalho">
+    <div class="container barra-navegacao">
+      <a class="marca" href="index.html" aria-label="Pedro Henrique, voltar ao portfólio">
+        <span class="marca-simbolo" aria-hidden="true">ph.</span>
+        <span>Pedro Henrique</span>
+      </a>
+      <button class="menu-botao" id="menu-botao-sobre" type="button" aria-expanded="false" aria-controls="menu-sobre">Menu</button>
+      <nav class="menu" id="menu-sobre" aria-label="Navegação do portfólio">
+        <a href="index.html#sobre">Sobre</a>
+        <a href="index.html#projetos">Projetos</a>
+        <a href="index.html#contato">Contato</a>
+      </nav>
+    </div>
+    <!-- DIVISOR ANGULAR Mantém o desenho e o alinhamento do cabeçalho da página principal. -->
+    <svg class="linha-angular linha-angular-limite linha-angular-inferior" viewBox="0 0 1120 20" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 18H330L350 2H1120"/><path class="linha-destaque" d="M0 18H140"/><path class="linha-interacao" d="M350 2H540"/><path class="linha-complementar" d="M330 18L350 2"/></svg>
+  </header>
+  <main id="conteudo-pessoal" tabindex="-1">
+
+    <!-- APRESENTAÇÃO PESSOAL Introduz os interesses além da programação e reutiliza a foto otimizada do portfólio. -->
+    <section class="container pessoal-abertura" aria-labelledby="titulo-pessoal">
+      <div class="pessoal-introducao">
+        <p class="eyebrow">MAIS SOBRE MIM</p>
+        <h1 class="titulo-display" id="titulo-pessoal">Além do código.</h1>
+        <p class="texto-leitura">Este espaço é para compartilhar coisas além da programação.</p>
+        <a class="botao botao-primario" href="index.html">Voltar ao portfólio</a>
+      </div>
+      <figure class="pessoal-retrato">
+        <img src="img/fotos/pedro-henrique-320.webp" srcset="img/fotos/pedro-henrique-320.webp 320w, img/fotos/pedro-henrique-640.webp 640w" sizes="(max-width: 767px) 128px, 176px" width="320" height="320" alt="Retrato em preto e branco de Pedro Henrique." decoding="async">
+      </figure>
+    </section>
+
+    <!-- ABAS DE INTERESSES Separa a apresentação pessoal, os jogos, os filmes e as séries; sem JavaScript todos os painéis continuam disponíveis. -->
+    <section class="container interesses-pessoais" aria-label="Interesses pessoais">
+      <div class="interesses-abas" id="interesses-abas" role="tablist" aria-label="Categorias de interesses" hidden>
+        <button class="interesse-aba" id="aba-hobbies" type="button" role="tab" aria-selected="true" aria-controls="hobbies" tabindex="0">Quem Sou Eu</button>
+        <button class="interesse-aba" id="aba-jogos" type="button" role="tab" aria-selected="false" aria-controls="jogos" tabindex="-1">Jogos favoritos</button>
+        <button class="interesse-aba" id="aba-filmes" type="button" role="tab" aria-selected="false" aria-controls="filmes" tabindex="-1">Filmes</button>
+        <button class="interesse-aba" id="aba-series" type="button" role="tab" aria-selected="false" aria-controls="series" tabindex="-1">Séries</button>
+      </div>
+      <section class="interesse-painel" id="hobbies" role="tabpanel" aria-labelledby="aba-hobbies" tabindex="0">
+        <!-- QUEM SOU EU Reúne os interesses, as paixões e os planos pessoais escritos por Pedro. -->
+        <div class="interesse-card quem-sou-texto">
+          <h2>Quem Sou Eu</h2>
+          <p class="texto-leitura">Sempre tive fascínio por descobrir e explorar. Um dos meus maiores sonhos é viajar pelo mundo, conhecer diferentes países, explorar novas culturas, contemplar paisagens e vivenciar experiências que me permitam enxergar a vida sob diferentes perspectivas.</p>
+
+          <p class="texto-leitura">No meu tempo livre, gosto de mergulhar em universos de aventura, fantasia e ficção científica por meio de jogos, filmes e séries. Histórias épicas, mitologias antigas, civilizações futuristas, personagens marcantes e mundos ricos em detalhes são elementos que despertam minha curiosidade e alimentam minha imaginação.</p>
+
+          <p class="texto-leitura">Também sou apaixonado por aventura, velocidade e adrenalina. Seja dirigindo, descendo tobogãs ou experimentando atrações radicais, gosto de atividades que proporcionam emoção e uma sensação de liberdade. Tenho também um grande interesse pela aviação, tanto pela tecnologia e engenharia das aeronaves quanto pelo fascínio de voar e explorar novos horizontes.</p>
+
+          <p class="texto-leitura">Valorizo os momentos de diversão com amigos e familiares, seja jogando dominó, UNO e outros jogos de mesa, seja jogando online com os amigos enquanto conversamos por chamadas de voz. Compartilhar experiências, dar boas risadas e aproveitar uma competição saudável são algumas das minhas formas favoritas de passar o tempo.</p>
+
+          <p class="texto-leitura">O futebol também ocupa um espaço especial na minha vida, principalmente quando se trata do Flamengo, meu time de coração. Ser rubro-negro é compartilhar emoções, celebrar conquistas e manter a paixão independentemente das circunstâncias.</p>
+
+          <p class="texto-leitura">Minhas cores favoritas são o preto e o vermelho. Gosto do contraste entre a elegância e a intensidade que essas cores transmitem. Além de representarem meu time de coração, elas refletem meu gosto estético.</p>
+
+          <p class="texto-leitura">Seja explorando mundos fictícios, percorrendo estradas, admirando os céus, vivendo grandes aventuras ou compartilhando momentos com pessoas especiais, o que me fascina é a possibilidade de descobrir o desconhecido e viver intensamente cada experiência.</p>
+
+          <p class="texto-leitura">Afinal, acredito que a vida é feita de histórias, paixões, jornadas e descobertas — e ainda tenho muitas pela frente.</p>
+        </div>
+      </section>
+      <section class="interesse-painel" id="jogos" role="tabpanel" aria-labelledby="aba-jogos" tabindex="0">
+        <!-- JOGOS FAVORITOS Reúne o Top 10 e a busca de jogos usando os componentes das outras abas. -->
+        <section class="cinema" id="jogos-secao" aria-labelledby="titulo-jogos">
+          <div class="cinema-cabecalho">
+            <div>
+              <p class="cinema-sobretitulo">MEUS FAVORITOS / JOGOS</p>
+              <h2 id="titulo-jogos">Jogos favoritos</h2>
+              <p class="cinema-subtitulo">Mundos para explorar, histórias para viver e mais uma partida.</p>
+            </div>
+            <a class="cinema-link" href="#jogos-biblioteca">Buscar no Top 10</a>
+          </div>
+
+          <!-- DESTAQUE PRINCIPAL A imagem local e o gradiente criam um banner legível para o jogo favorito. -->
+          <article class="cinema-hero" id="jogos-hero" aria-labelledby="titulo-witcher">
+            <img class="cinema-hero-imagem" src="img/jogos/the-witcher-3-banner.webp" width="1600" height="900" alt="Arte de The Witcher 3: Wild Hunt com Geralt de Rívia." loading="lazy" decoding="async">
+            <div class="cinema-hero-conteudo">
+              <p class="cinema-destaque-label"><span class="cinema-numero-destaque">01</span> NO MEU RANKING</p>
+              <h2 id="titulo-witcher">The Witcher 3<br>Wild Hunt</h2>
+              <p class="cinema-hero-meta">2015 <span aria-hidden="true">/</span> RPG · Ação · Aventura</p>
+              <p class="cinema-hero-descricao">No papel de Geralt de Rívia, uma jornada por reinos em guerra, criaturas fantásticas e escolhas que deixam marcas.</p>
+              <button class="cinema-botao" type="button" data-jogo="the-witcher-3" aria-haspopup="dialog">Explorar o jogo</button>
+            </div>
+            <span class="cinema-hero-rodape" aria-hidden="true">O MEU JOGO FAVORITO</span>
+          </article>
+
+          <!-- PÓDIO O JavaScript apresenta os três favoritos com capas, posição e ano de lançamento. -->
+          <section class="cinema-bloco cinema-revelar" aria-labelledby="titulo-podio-jogos">
+            <div class="cinema-titulo-linha">
+              <div><p class="cinema-sobretitulo">OS FAVORITOS DOS FAVORITOS</p><h2 id="titulo-podio-jogos">Meu pódio</h2></div>
+              <p class="cinema-nota">Três universos. Muitas histórias.</p>
+            </div>
+            <div class="cinema-podio" id="jogos-podio"></div>
+          </section>
+
+          <!-- CARROSSEL DO RANKING Permite explorar do quarto ao décimo lugar com botões, teclado, roda do mouse ou toque. -->
+          <section class="cinema-bloco cinema-revelar" aria-labelledby="titulo-ranking-jogos">
+            <div class="cinema-titulo-linha">
+              <div><p class="cinema-sobretitulo">A SELEÇÃO CONTINUA</p><h2 id="titulo-ranking-jogos">Completando o Top 10</h2></div>
+              <div class="cinema-controles" aria-label="Controles do ranking">
+                <button class="cinema-seta cinema-seta-anterior" id="jogos-anterior" type="button" aria-label="Jogo anterior" aria-controls="jogos-ranking"><span aria-hidden="true">‹</span></button>
+                <button class="cinema-seta" id="jogos-proximo" type="button" aria-label="Próximo jogo" aria-controls="jogos-ranking"><span aria-hidden="true">›</span></button>
+              </div>
+            </div>
+            <div class="cinema-ranking" id="jogos-ranking" tabindex="0" role="region" aria-label="Jogos nas posições 4 a 10"></div>
+            <div class="cinema-trilho-rodape"><p>Deslize para descobrir. Selecione uma capa para explorar.</p><p id="jogos-posicao" aria-live="polite" aria-atomic="true"></p></div>
+          </section>
+
+          <!-- BIBLIOTECA EXPANSÍVEL Reúne apenas o Top 10 em uma área que pode ser aberta, pesquisada e filtrada. -->
+          <details class="cinema-biblioteca cinema-revelar" id="jogos-biblioteca">
+            <summary><span><span class="cinema-sobretitulo">ENCONTRE SEUS FAVORITOS</span><span class="cinema-summary-titulo">Explorar o Top 10</span><span class="cinema-summary-nota">10 jogos e coleções · abra para explorar</span></span><span class="cinema-expandir" aria-hidden="true">+</span></summary>
+            <div class="cinema-biblioteca-conteudo">
+              <p class="cinema-biblioteca-intro">Os dez primeiros do meu ranking, reunidos para busca por título ou gênero.</p>
+              <div class="cinema-filtros">
+                <div><label for="jogos-busca">Buscar jogo ou franquia</label><input id="jogos-busca" type="search" placeholder="Ex.: Minecraft, Black Flag…" autocomplete="off"></div>
+                <div><label for="jogos-genero">Gênero</label><select id="jogos-genero"><option value="">Todos os gêneros</option></select></div>
+              </div>
+              <p class="cinema-resultados" id="jogos-resultados" role="status" aria-atomic="true"></p>
+              <div class="cinema-biblioteca-grade" id="jogos-biblioteca-grade"></div>
+              <p id="jogos-vazio" hidden>Nenhum título encontrado. Tente outra busca ou gênero.</p>
+              <p class="cinema-fontes">Capas e imagens promocionais dos respectivos estúdios. <a href="img/jogos/FONTES.txt">Consultar fontes das imagens</a>.</p>
+            </div>
+          </details>
+          <noscript><p>Ative o JavaScript para explorar as capas, a busca e os detalhes. Meu Top 10:</p><ol><li>The Witcher 3: Wild Hunt</li><li>Cyberpunk 2077</li><li>Red Dead Redemption 2</li><li>War Thunder</li><li>Hell Let Loose</li><li>Hearts of Iron IV</li><li>Batman: Arkham Knight</li><li>Crusader Kings III</li><li>Minecraft</li><li>Assassin’s Creed</li></ol></noscript>
+        </section>
+      </section>
+      <section class="interesse-painel" id="filmes" role="tabpanel" aria-labelledby="aba-filmes" tabindex="0">
+        <!-- CINEMA PESSOAL Reúne o destaque, o ranking e a biblioteca sem alterar a página principal do portfólio. -->
+        <section class="cinema" id="cinema-secao" aria-labelledby="titulo-cinema">
+          <div class="cinema-cabecalho">
+            <div>
+              <p class="cinema-sobretitulo">MEUS FAVORITOS / CINEMA</p>
+              <h2 id="titulo-cinema">Filmes e franquias</h2>
+              <p class="cinema-subtitulo">Histórias, personagens e universos que marcaram minha vida.</p>
+            </div>
+            <a class="cinema-link" href="#cinema-biblioteca">Buscar no Top 10</a>
+          </div>
+
+          <!-- DESTAQUE PRINCIPAL A imagem local e o gradiente criam um banner legível para a franquia favorita. -->
+          <article class="cinema-hero" id="cinema-hero" aria-labelledby="titulo-piratas">
+            <img class="cinema-hero-imagem" src="img/cinema/piratas-banner.webp" width="1600" height="900" alt="Arte de Piratas do Caribe com Elizabeth Swann, Will Turner, Jack Sparrow e Barbossa." loading="lazy" decoding="async">
+            <div class="cinema-hero-conteudo">
+              <p class="cinema-destaque-label"><span class="cinema-numero-destaque">01</span> NO MEU RANKING</p>
+              <h2 id="titulo-piratas">Piratas<br>do Caribe</h2>
+              <p class="cinema-hero-meta">2003–2017 <span aria-hidden="true">/</span> 5 filmes <span aria-hidden="true">/</span> Aventura · Fantasia · Ação</p>
+              <p class="cinema-hero-descricao">Mares desconhecidos, tesouros amaldiçoados e o imprevisível Jack Sparrow. Uma aventura que sempre vale revisitar.</p>
+              <button class="cinema-botao" type="button" data-filme="piratas" aria-haspopup="dialog">Explorar a franquia</button>
+            </div>
+            <span class="cinema-hero-rodape" aria-hidden="true">A MINHA SESSÃO FAVORITA</span>
+          </article>
+
+          <!-- PÓDIO O JavaScript apresenta os três favoritos com pôsteres, posição e quantidade de filmes. -->
+          <section class="cinema-bloco cinema-revelar" aria-labelledby="titulo-podio">
+            <div class="cinema-titulo-linha">
+              <div><p class="cinema-sobretitulo">OS FAVORITOS DOS FAVORITOS</p><h2 id="titulo-podio">Meu pódio</h2></div>
+              <p class="cinema-nota">Três universos. Muitas histórias.</p>
+            </div>
+            <div class="cinema-podio" id="cinema-podio"></div>
+          </section>
+
+          <!-- CARROSSEL DO RANKING Permite explorar do quarto ao décimo lugar com botões, teclado, roda do mouse ou toque. -->
+          <section class="cinema-bloco cinema-revelar" aria-labelledby="titulo-ranking">
+            <div class="cinema-titulo-linha">
+              <div><p class="cinema-sobretitulo">A SELEÇÃO CONTINUA</p><h2 id="titulo-ranking">Completando o Top 10</h2></div>
+              <div class="cinema-controles" aria-label="Controles do ranking">
+                <button class="cinema-seta cinema-seta-anterior" id="cinema-anterior" type="button" aria-label="Filme anterior" aria-controls="cinema-ranking"><span aria-hidden="true">‹</span></button>
+                <button class="cinema-seta" id="cinema-proximo" type="button" aria-label="Próximo filme" aria-controls="cinema-ranking"><span aria-hidden="true">›</span></button>
+              </div>
+            </div>
+            <div class="cinema-ranking" id="cinema-ranking" tabindex="0" role="region" aria-label="Filmes nas posições 4 a 10"></div>
+            <div class="cinema-trilho-rodape"><p>Deslize para descobrir. Selecione um pôster para explorar.</p><p id="cinema-posicao" aria-live="polite" aria-atomic="true"></p></div>
+          </section>
+
+          <!-- BIBLIOTECA EXPANSÍVEL Reúne apenas o Top 10 em uma área que pode ser aberta, pesquisada e filtrada. -->
+          <details class="cinema-biblioteca cinema-revelar" id="cinema-biblioteca">
+            <summary><span><span class="cinema-sobretitulo">ENCONTRE SEUS FAVORITOS</span><span class="cinema-summary-titulo">Explorar o Top 10</span><span class="cinema-summary-nota">10 filmes e franquias · abra para explorar</span></span><span class="cinema-expandir" aria-hidden="true">+</span></summary>
+            <div class="cinema-biblioteca-conteudo">
+              <p class="cinema-biblioteca-intro">Meus dez filmes e franquias favoritos, reunidos para busca por título ou gênero.</p>
+              <div class="cinema-filtros">
+                <div><label for="cinema-busca">Buscar filme ou franquia</label><input id="cinema-busca" type="search" placeholder="Ex.: Vingadores, John Wick…" autocomplete="off"></div>
+                <div><label for="cinema-genero">Gênero</label><select id="cinema-genero"><option value="">Todos os gêneros</option></select></div>
+              </div>
+              <p class="cinema-resultados" id="cinema-resultados" role="status" aria-atomic="true"></p>
+              <div class="cinema-biblioteca-grade" id="cinema-biblioteca-grade"></div>
+              <p id="cinema-vazio" hidden>Nenhum título encontrado. Tente outra busca ou gênero.</p>
+              <p class="cinema-fontes">Pôsteres e imagens promocionais dos respectivos estúdios. <a href="img/cinema/FONTES.txt">Consultar fontes das imagens</a>.</p>
+            </div>
+          </details>
+          <noscript><p>Ative o JavaScript para explorar os pôsteres, a busca e os detalhes das franquias. Meu Top 10:</p><ol><li>Piratas do Caribe</li><li>Homem de Ferro</li><li>John Wick</li><li>Vingadores</li><li>MonsterVerse — Godzilla e Kong</li><li>Percy Jackson</li><li>Epic: O Reino Escondido</li><li>As Viagens de Gulliver</li><li>Viagem ao Centro da Terra</li><li>MIB: Homens de Preto</li></ol></noscript>
+        </section>
+      </section>
+      <section class="interesse-painel" id="series" role="tabpanel" aria-labelledby="aba-series" tabindex="0">
+        <!-- SÉRIES FAVORITAS Reutiliza o estilo da aba Filmes para apresentar as dez séries na ordem escolhida. -->
+        <section class="cinema" id="series-secao" aria-labelledby="titulo-series">
+          <div class="cinema-cabecalho">
+            <div>
+              <p class="cinema-sobretitulo">MEUS FAVORITOS / SÉRIES</p>
+              <h2 id="titulo-series">Séries favoritas</h2>
+              <p class="cinema-subtitulo">Histórias que sempre deixam vontade de ver mais um episódio.</p>
+            </div>
+            <a class="cinema-link" href="#series-biblioteca">Buscar no Top 10</a>
+          </div>
+
+          <!-- DESTAQUE PRINCIPAL A imagem local e o gradiente criam um banner legível para a série favorita. -->
+          <article class="cinema-hero" id="series-hero" aria-labelledby="titulo-one-piece">
+            <img class="cinema-hero-imagem" src="img/series/one-piece-banner.webp" width="1600" height="900" alt="Luffy e a tripulação dos Chapéus de Palha no anime One Piece." loading="lazy" decoding="async">
+            <div class="cinema-hero-conteudo">
+              <p class="cinema-destaque-label"><span class="cinema-numero-destaque">01</span> NO MEU RANKING</p>
+              <h2 id="titulo-one-piece">One Piece</h2>
+              <p class="cinema-hero-meta">Estreia em 1999 <span aria-hidden="true">/</span> Anime <span aria-hidden="true">/</span> Aventura · Fantasia</p>
+              <p class="cinema-hero-descricao">Um chapéu de palha, uma tripulação e um sonho: encontrar o One Piece. Uma jornada de aventura, amizade e liberdade pelos mares.</p>
+              <button class="cinema-botao" type="button" data-serie="one-piece" aria-haspopup="dialog">Explorar a série</button>
+            </div>
+            <span class="cinema-hero-rodape" aria-hidden="true">A MINHA SÉRIE FAVORITA</span>
+          </article>
+
+          <!-- PÓDIO O JavaScript apresenta os três favoritos com pôsteres, posição e ano de estreia. -->
+          <section class="cinema-bloco cinema-revelar" aria-labelledby="titulo-podio-series">
+            <div class="cinema-titulo-linha">
+              <div><p class="cinema-sobretitulo">OS FAVORITOS DOS FAVORITOS</p><h2 id="titulo-podio-series">Meu pódio</h2></div>
+              <p class="cinema-nota">Três universos. Muitas histórias.</p>
+            </div>
+            <div class="cinema-podio" id="series-podio"></div>
+          </section>
+
+          <!-- CARROSSEL DO RANKING Permite explorar do quarto ao décimo lugar com botões, teclado, roda do mouse ou toque. -->
+          <section class="cinema-bloco cinema-revelar" aria-labelledby="titulo-ranking-series">
+            <div class="cinema-titulo-linha">
+              <div><p class="cinema-sobretitulo">A SELEÇÃO CONTINUA</p><h2 id="titulo-ranking-series">Completando o Top 10</h2></div>
+              <div class="cinema-controles" aria-label="Controles do ranking">
+                <button class="cinema-seta cinema-seta-anterior" id="series-anterior" type="button" aria-label="Série anterior" aria-controls="series-ranking"><span aria-hidden="true">‹</span></button>
+                <button class="cinema-seta" id="series-proximo" type="button" aria-label="Próxima série" aria-controls="series-ranking"><span aria-hidden="true">›</span></button>
+              </div>
+            </div>
+            <div class="cinema-ranking" id="series-ranking" tabindex="0" role="region" aria-label="Séries nas posições 4 a 10"></div>
+            <div class="cinema-trilho-rodape"><p>Deslize para descobrir. Selecione um pôster para explorar.</p><p id="series-posicao" aria-live="polite" aria-atomic="true"></p></div>
+          </section>
+
+          <!-- BIBLIOTECA EXPANSÍVEL Reúne apenas o Top 10 em uma área que pode ser aberta, pesquisada e filtrada. -->
+          <details class="cinema-biblioteca cinema-revelar" id="series-biblioteca">
+            <summary><span><span class="cinema-sobretitulo">ENCONTRE SEUS FAVORITOS</span><span class="cinema-summary-titulo">Explorar o Top 10</span><span class="cinema-summary-nota">10 séries favoritas · abra para explorar</span></span><span class="cinema-expandir" aria-hidden="true">+</span></summary>
+            <div class="cinema-biblioteca-conteudo">
+              <p class="cinema-biblioteca-intro">As dez séries do meu ranking reunidas em um só lugar. Explore por título ou escolha um gênero para encontrar a próxima história.</p>
+              <div class="cinema-filtros">
+                <div><label for="series-busca">Buscar série</label><input id="series-busca" type="search" placeholder="Ex.: One Piece, Loki…" autocomplete="off"></div>
+                <div><label for="series-genero">Gênero</label><select id="series-genero"><option value="">Todos os gêneros</option></select></div>
+              </div>
+              <p class="cinema-resultados" id="series-resultados" role="status" aria-atomic="true"></p>
+              <div class="cinema-biblioteca-grade" id="series-biblioteca-grade"></div>
+              <p id="series-vazio" hidden>Nenhum título encontrado. Tente outra busca ou gênero.</p>
+              <p class="cinema-fontes">Pôsteres e imagens promocionais dos respectivos estúdios. <a href="img/series/FONTES.txt">Consultar fontes das imagens</a>.</p>
+            </div>
+          </details>
+          <noscript><p>Ative o JavaScript para explorar os pôsteres, a busca e os detalhes das séries. Meu Top 10:</p><ol><li>One Piece</li><li>Better Call Saul</li><li>Gravity Falls</li><li>Breaking Bad</li><li>Loki</li><li>La Casa de Papel</li><li>Star Trek: Discovery</li><li>Rick and Morty</li><li>Justiceiro</li><li>Cavaleiro da Lua</li></ol></noscript>
+        </section>
+      </section>
+    </section>
+  </main>
+
+  <!-- DETALHES DO FILME A janela nativa mantém o foco no conteúdo aberto e recebe os dados do título escolhido. -->
+  <dialog class="cinema-modal" id="cinema-modal" aria-labelledby="cinema-modal-titulo" aria-describedby="cinema-modal-descricao">
+    <button class="cinema-fechar" id="cinema-fechar" type="button" aria-label="Fechar detalhes do filme" autofocus>Fechar <span aria-hidden="true">×</span></button>
+    <div class="cinema-modal-grade">
+      <div class="cinema-modal-visual"><img id="cinema-modal-poster" width="400" height="600" alt="" decoding="async"></div>
+      <div class="cinema-modal-conteudo">
+        <p class="cinema-sobretitulo" id="cinema-modal-meta"></p>
+        <h2 id="cinema-modal-titulo"></h2>
+        <p class="cinema-modal-generos" id="cinema-modal-generos"></p>
+        <p id="cinema-modal-descricao"></p>
+        <h3>Filmes desta seleção</h3>
+        <ol class="cinema-filmografia" id="cinema-modal-lista"></ol>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- DETALHES DO JOGO A janela nativa mantém o foco no conteúdo aberto e recebe os dados do jogo ou coleção escolhida. -->
+  <dialog class="cinema-modal" id="jogos-modal" aria-labelledby="jogos-modal-titulo" aria-describedby="jogos-modal-descricao">
+    <button class="cinema-fechar" id="jogos-fechar" type="button" aria-label="Fechar detalhes do jogo" autofocus>Fechar <span aria-hidden="true">×</span></button>
+    <div class="cinema-modal-grade">
+      <div class="cinema-modal-visual"><img id="jogos-modal-poster" width="400" height="600" alt="" decoding="async"></div>
+      <div class="cinema-modal-conteudo">
+        <p class="cinema-sobretitulo" id="jogos-modal-meta"></p>
+        <h2 id="jogos-modal-titulo"></h2>
+        <p class="cinema-modal-generos" id="jogos-modal-generos"></p>
+        <p id="jogos-modal-descricao"></p>
+        <h3>Jogos desta seleção</h3>
+        <ol class="cinema-filmografia" id="jogos-modal-lista"></ol>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- DETALHES DA SÉRIE A janela nativa mantém o foco no conteúdo aberto e recebe os dados da série escolhida. -->
+  <dialog class="cinema-modal" id="series-modal" aria-labelledby="series-modal-titulo" aria-describedby="series-modal-descricao">
+    <button class="cinema-fechar" id="series-fechar" type="button" aria-label="Fechar detalhes da série" autofocus>Fechar <span aria-hidden="true">×</span></button>
+    <div class="cinema-modal-grade">
+      <div class="cinema-modal-visual"><img id="series-modal-poster" width="400" height="600" alt="" decoding="async"></div>
+      <div class="cinema-modal-conteudo">
+        <p class="cinema-sobretitulo" id="series-modal-meta"></p>
+        <h2 id="series-modal-titulo"></h2>
+        <p class="cinema-modal-generos" id="series-modal-generos"></p>
+        <p id="series-modal-descricao"></p>
+        <h3>Ficha da série</h3>
+        <ul class="cinema-filmografia" id="series-modal-lista"></ul>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- RODAPÉ Reutiliza o alinhamento do portfólio e reserva um campo para o ano atualizado pelo JavaScript desta página. -->
+  <footer class="rodape">
+    <svg class="linha-angular linha-angular-limite linha-angular-superior" viewBox="0 0 1120 20" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 18H760L780 2H1120"/><path class="linha-destaque" d="M0 18H140"/><path class="linha-interacao" d="M780 2H960"/><path class="linha-complementar" d="M760 18L780 2"/></svg>
+    <div class="container rodape-linha">
+      <p>© <span id="ano-sobre">2026</span> Pedro Henrique. Feito com muitos Monsters e algumas linhas de código.</p>
+      <a class="link-simples" href="index.html">Voltar ao portfólio</a>
+    </div>
+  </footer>
+</body>
+</html>

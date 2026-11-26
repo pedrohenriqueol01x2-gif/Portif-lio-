@@ -1,0 +1,30 @@
+LOGOS COLORIDOS — MINHA BASE
+
+HTML, CSS, JavaScript, Python, Figma, MySQL e C:
+Arquivos SVG originais do projeto Devicon, sem alteração de geometria ou cores.
+Projeto: https://github.com/devicons/devicon
+Licença: MIT; cópia integral em DEVICON-LICENSE.txt.
+As marcas pertencem aos respectivos titulares; os logos identificam tecnologias estudadas.
+
+Arquivos e origens:
+html.svg: https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg
+css.svg: https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg
+javascript.svg: https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg
+python.svg: https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg
+figma.svg: https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg
+mysql.svg: https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg
+c.svg: https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg
+
+Uso: somente a faixa Minha Base. Os ícones monocromáticos nas demais áreas permanecem independentes.
+Nenhum SVG executa scripts ou carrega recursos externos.
+
+BrModelo:
+Arquivo integrado: brmodelo.webp (adaptação preparada separadamente com imagegen).
+Origem do ícone: https://raw.githubusercontent.com/chcandido/brModelo/master/src/imagens/icone.png
+Repositório oficial: https://github.com/chcandido/brModelo
+O original tem caixas verdes/amarelas e fundo branco opaco.
+Adaptação: remoção do fundo branco para transparência, preservando desenho e cores do ícone original.
+A intervenção não estabelece uma nova identidade visual da ferramenta.
+Licença do original: GNU GPL v3; texto integral em ../BRMODELO-LICENSE.txt.
+
+Na versão colorida do BrModelo, os contornos e conexões usam tons claros para leitura sobre o fundo escuro, preservando o fundo transparente e os destaques verdes e amarelos.

@@ -1,0 +1,13 @@
+ILUSTRAÇÕES DOS PROJETOS
+
+As quatro ilustrações conceituais desta pasta foram geradas com a ferramenta de geração de imagens da OpenAI para este portfólio. São composições ilustrativas originais e não são capturas reais dos projetos, do Figma, de sistemas em funcionamento ou de bancos de dados.
+
+Direção visual: série colorida minimalista com fundo #080D10, superfícies em azul-marinho #122128 e destaques em ciano #00E5F5, amarelo #FFEB00, rosa #FF389B e branco #F1F3F4. As versões coloridas foram criadas com a ferramenta de geração de imagens da OpenAI a partir das ilustrações conceituais originais.
+
+Arquivos e temas:
+- somy-banner.webp: estoque de loja e relacionamento entre tabelas.
+- f1-banner.webp: automobilismo, circuito e cinco nós de dados.
+- figma-taxacao-banner.webp: wireframes de interface, carrinho e cálculo de taxação.
+- portfolio-banner.webp: composição de página web, navegador e símbolos de código.
+
+Preparação para o site: arquivos gerados em PNG 2172 x 724 pixels; apenas redimensionados, sem recorte, e codificados como WebP 1200 x 400 pixels para reduzir o tamanho. Os originais foram preservados no ambiente de criação. Os títulos e descrições dos projetos permanecem em texto HTML fora destas imagens.

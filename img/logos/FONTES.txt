@@ -1,0 +1,26 @@
+LOGOS LOCAIS DO PORTFÓLIO
+
+HTML, CSS, JavaScript, Python, Figma, MySQL e C:
+Ícones do projeto Simple Icons (CC0 1.0 Universal).
+As marcas continuam pertencendo aos respectivos titulares.
+Alteração visual: apenas preenchimento #CFCFCF; geometria preservada.
+
+html: https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/html5.svg
+css: https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/css.svg
+javascript: https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/javascript.svg
+python: https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/python.svg
+figma: https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/figma.svg
+mysql: https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/mysql.svg
+c: https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/c.svg
+
+BrModelo: ícone original da aplicação, sem alteração do arquivo.
+https://raw.githubusercontent.com/chcandido/brModelo/master/src/imagens/icone.png
+Repositório oficial: https://github.com/chcandido/brModelo
+Licença do repositório: GNU GPL v3; cópia em BRMODELO-LICENSE.txt.
+Fonte da imagem: src/imagens/icone.png, distribuída como bitmap PNG no repositório.
+A licença do BrModelo aplica-se ao ícone incluído, não aos arquivos independentes do site.
+O uso dos logos identifica ferramentas estudadas, sem sugerir patrocínio ou parceria.
+Verificação de origem: ícone icone.png obtido diretamente da pasta src/imagens do repositório oficial. FramePrincipal.java configura o ícone da janela via recurso Controler.interface.Icone.
+Código: https://github.com/chcandido/brModelo/blob/master/src/principal/FramePrincipal.java
+
+Versão de exibição brmodelo-transparente.webp: adaptação monocromática com fundo transparente para o portfólio, baseada no ícone original acima. O PNG original e a licença foram mantidos.

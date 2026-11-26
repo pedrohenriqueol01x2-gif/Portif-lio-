@@ -1,0 +1,646 @@
+/* IDENTIDADE DO CINEMA Reutiliza as cores, a fonte e os componentes do portfólio dentro da área de filmes. */
+
+.cinema, .cinema-modal {
+  --cinema-fundo: var(--bg-primary);
+  --cinema-superficie: var(--surface-soft);
+  --cinema-acento: var(--accent-secondary);
+  --cinema-texto: var(--text-primary);
+  --cinema-legenda: var(--text-secondary);
+  color: var(--cinema-texto);
+}
+
+.cinema-cabecalho, .cinema-titulo-linha {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.cinema h2 {
+  margin-bottom: 0;
+}
+
+.cinema-subtitulo {
+  max-width: 54ch;
+  margin: 12px 0 0;
+}
+
+/* CAPAS COLORIDAS Mantém os pôsteres nas cores originais e preserva os banners em preto e branco. */
+
+.cinema-hero-imagem {
+  filter: grayscale(1);
+}
+
+.cinema-cartaz img, .cinema-modal-visual img {
+  filter: none;
+}
+
+.cinema-sobretitulo {
+  display: block;
+  margin: 0 0 10px;
+  color: var(--cinema-acento);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0.09em;
+}
+
+.cinema-link {
+  flex-shrink: 0;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--cinema-acento);
+  font-size: 14px;
+}
+
+.cinema-link:hover {
+  color: var(--cinema-acento);
+}
+
+/* BANNER CINEMATOGRÁFICO Sobrepõe gradientes à imagem original e mantém o texto em uma área escura e legível. */
+
+.cinema-hero {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-height: 550px;
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--cinema-fundo);
+  border: 1px solid var(--border-subtle);
+}
+
+.cinema-hero-imagem {
+  position: absolute;
+  inset: -24px 0;
+  z-index: -2;
+  width: 100%;
+  height: calc(100% + 48px);
+  object-fit: cover;
+  object-position: center 35%;
+  transform: translateY(var(--cinema-parallax, 0px));
+}
+
+.cinema-hero::before {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  content: "";
+  background: linear-gradient(90deg, rgb(8 13 16 / 96%), rgb(8 13 16 / 88%) 55%, rgb(8 13 16 / 8%) 95%), linear-gradient(0deg, var(--cinema-fundo), transparent 85%);
+}
+
+.cinema-hero-conteudo {
+  max-width: 610px;
+  padding: 48px;
+}
+
+.cinema-destaque-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+
+.cinema-numero-destaque {
+  padding: 4px 9px;
+  border: 1px solid var(--accent-primary);
+  color: var(--accent-primary);
+  font-size: 16px;
+  letter-spacing: 0;
+}
+
+.cinema-hero h2 {
+  margin-bottom: 20px;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+
+.cinema-hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  margin-bottom: 16px;
+  color: var(--cinema-texto);
+  font-size: 13px;
+}
+
+.cinema-hero-descricao {
+  max-width: 46ch;
+  margin-bottom: 24px;
+  color: var(--cinema-texto);
+}
+
+.cinema-botao {
+  min-height: 48px;
+  padding: 12px 22px;
+  border: 1px solid var(--cinema-acento);
+  background: var(--cinema-acento);
+  color: var(--bg-primary);
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 180ms ease, color 180ms ease;
+}
+
+.cinema-botao:hover {
+  border-color: var(--cinema-acento);
+  background: transparent;
+  color: var(--cinema-texto);
+}
+
+.cinema-hero-rodape {
+  position: absolute;
+  right: 24px;
+  bottom: 24px;
+  color: var(--cinema-texto);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+}
+
+/* PÔSTERES E PÓDIO Mantém os cartazes originais e identifica os favoritos pelos números do ranking. */
+
+.cinema-bloco {
+  margin-top: 64px;
+}
+
+.cinema-nota {
+  margin: 0;
+  color: var(--cinema-legenda);
+  font-size: 14px;
+}
+
+.cinema-podio {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.cinema-card {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  background: var(--cinema-superficie);
+  transition: transform 240ms ease, border-color 240ms ease;
+}
+
+.cinema-card:hover {
+  border-color: var(--cinema-acento);
+  transform: translateY(-6px);
+}
+
+.cinema-cartaz {
+  position: relative;
+  aspect-ratio: 2 / 3;
+  overflow: hidden;
+  background: var(--cinema-fundo);
+}
+
+.cinema-cartaz img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 400ms ease;
+}
+
+.cinema-card:hover .cinema-cartaz img {
+  transform: scale(1.035);
+}
+
+.cinema-posicao-card {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  display: grid;
+  place-items: center;
+  min-width: 36px;
+  height: 36px;
+  padding: 0 6px;
+  border: 1px solid var(--cinema-acento);
+  background: var(--cinema-fundo);
+  color: var(--cinema-texto);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.cinema-card-conteudo {
+  padding: 18px;
+}
+
+.cinema-card-titulo {
+  margin: 0 0 8px;
+  font-size: 17px;
+  line-height: 1.35;
+}
+
+.cinema-card-abrir {
+  padding: 0;
+  border: 0;
+  background: none;
+  text-align: left;
+  font: inherit;
+  color: inherit;
+}
+
+.cinema-card-abrir::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+}
+
+.cinema-card-meta {
+  margin: 0;
+  color: var(--cinema-legenda);
+  font-size: 13px;
+}
+
+.cinema-card-acao {
+  display: block;
+  margin-top: 16px;
+  color: var(--cinema-acento);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* CARROSSEL HORIZONTAL Combina rolagem nativa contínua e controles que permanecem acessíveis pelo teclado. */
+
+.cinema-controles {
+  display: flex;
+  flex-shrink: 0;
+  gap: 8px;
+}
+
+.cinema-seta {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  border: 1px solid var(--text-secondary);
+  background: var(--cinema-fundo);
+  font-size: 30px;
+  line-height: 1;
+}
+
+.cinema-seta:hover {
+  border-color: var(--cinema-acento);
+  background: var(--cinema-superficie);
+}
+
+.cinema-seta[aria-disabled="true"] {
+  color: var(--text-secondary);
+}
+
+.cinema-ranking {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - 72px) / 4);
+  gap: 24px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 8px 0 16px;
+  scroll-snap-type: none;
+  scrollbar-color: var(--cinema-acento) var(--border-subtle);
+  scrollbar-width: thin;
+}
+
+.cinema-trilho-rodape {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 12px;
+  color: var(--cinema-legenda);
+  font-size: 13px;
+}
+
+.cinema-trilho-rodape p {
+  margin: 0;
+}
+
+#cinema-posicao {
+  flex-shrink: 0;
+}
+
+/* BIBLIOTECA E FILTROS O elemento details recolhe a coleção e os campos recebem rótulos visíveis e foco destacado. */
+
+.cinema-biblioteca {
+  margin-top: 56px;
+  border: 1px solid var(--border-subtle);
+  background: var(--cinema-fundo);
+  scroll-margin-top: 24px;
+}
+
+.cinema-biblioteca summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 32px;
+  list-style: none;
+  cursor: pointer;
+}
+
+.cinema-biblioteca summary::-webkit-details-marker {
+  display: none;
+}
+
+.cinema-summary-titulo {
+  display: block;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.cinema-summary-nota {
+  display: block;
+  margin-top: 8px;
+  color: var(--cinema-legenda);
+  font-size: 14px;
+}
+
+.cinema-expandir {
+  font-size: 32px;
+  line-height: 1;
+  color: var(--cinema-acento);
+  transition: transform 200ms ease;
+}
+
+.cinema-biblioteca[open] .cinema-expandir {
+  transform: rotate(45deg);
+}
+
+.cinema-biblioteca-conteudo {
+  padding: 0 32px 32px;
+}
+
+.cinema-biblioteca-intro {
+  max-width: 70ch;
+  color: var(--cinema-legenda);
+}
+
+.cinema-filtros {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  margin: 24px 0 16px;
+}
+
+.cinema-filtros label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.cinema-filtros input, .cinema-filtros select {
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 14px;
+  border: 1px solid var(--text-secondary);
+  border-radius: 0;
+  background: var(--cinema-fundo);
+  color: var(--cinema-texto);
+  font: inherit;
+}
+
+.cinema-filtros input::placeholder {
+  color: var(--cinema-texto);
+}
+
+.cinema-filtros select {
+  appearance: none;
+  padding-right: 40px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%2300E5F5' stroke-width='1.5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+}
+
+.cinema-resultados {
+  color: var(--cinema-legenda);
+  font-size: 14px;
+}
+
+.cinema-biblioteca-grade {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 24px 16px;
+}
+
+.cinema-biblioteca-grade .cinema-card-conteudo {
+  padding: 14px;
+}
+
+.cinema-biblioteca-grade .cinema-card-titulo {
+  font-size: 15px;
+}
+
+.cinema-fontes {
+  margin: 32px 0 0;
+  color: var(--cinema-legenda);
+  font-size: 12px;
+}
+
+.cinema-fontes a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* JANELA DE DETALHES Usa o dialog nativo para conter o foco, com pôster e filmografia que cabem na altura disponível. */
+
+.cinema-modal {
+  width: min(900px, calc(100% - 40px));
+  max-height: calc(100% - 40px);
+  padding: 0;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  overflow-y: auto;
+}
+
+.cinema-modal::backdrop {
+  background: rgb(8 13 16 / 88%);
+}
+
+body.cinema-modal-aberto {
+  overflow: hidden;
+}
+
+.cinema-fechar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  min-height: 44px;
+  margin: 16px 16px 0 auto;
+  padding: 8px 14px;
+  border: 1px solid var(--text-secondary);
+  background: var(--cinema-superficie);
+  font-size: 14px;
+}
+
+.cinema-fechar span {
+  font-size: 22px;
+  line-height: 1;
+}
+
+.cinema-modal-grade {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.5fr);
+  align-items: start;
+  gap: 32px;
+  padding: 24px 32px 32px;
+}
+
+.cinema-modal-visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.cinema-modal h2 {
+  margin-bottom: 16px;
+  font-size: 30px;
+}
+
+.cinema-modal-generos {
+  color: var(--cinema-legenda);
+  font-size: 14px;
+}
+
+.cinema-modal h3 {
+  margin: 28px 0 16px;
+  font-size: 18px;
+}
+
+.cinema-filmografia {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.cinema-filmografia li {
+  padding: 10px 0 10px 4px;
+  border-top: 1px solid var(--border-subtle);
+  font-size: 14px;
+}
+
+.cinema-filmografia li::marker {
+  color: var(--cinema-acento);
+}
+
+/* MOVIMENTO E ACESSIBILIDADE Ativa efeitos apenas com suporte e respeita foco de teclado e preferência por menos movimento. */
+
+.cinema :focus-visible, .cinema-modal :focus-visible {
+  outline: 2px solid var(--cinema-acento);
+  outline-offset: 4px;
+}
+
+.cinema-card:focus-within {
+  outline: 2px solid var(--cinema-acento);
+  outline-offset: -2px;
+}
+
+.cinema-com-movimento .cinema-revelar {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 700ms ease, transform 700ms cubic-bezier(.16, 1, .3, 1);
+}
+
+.cinema-com-movimento .cinema-revelar.visivel, .cinema-com-movimento .cinema-revelar:focus-within {
+  opacity: 1;
+  transform: none;
+}
+
+.cinema-modal-entrando {
+  animation: cinema-abrir 220ms ease both;
+}
+
+.cinema-modal-saindo {
+  animation: cinema-fechar 160ms ease both;
+}
+
+@keyframes cinema-abrir {
+  from { opacity: 0; transform: translateY(20px) scale(0.98); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes cinema-fechar {
+  to { opacity: 0; transform: translateY(12px) scale(0.98); }
+}
+
+/* TELAS MENORES Reduz a quantidade de colunas e mantém os gestos nativos e os campos sem estourar a largura da tela. */
+
+@media (max-width: 991.98px) {
+  .cinema-ranking { grid-auto-columns: calc((100% - 48px) / 3); }
+  .cinema-biblioteca-grade { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .cinema-podio { gap: 16px; }
+  .cinema-hero-rodape { display: none; }
+  .cinema-hero { display: block; min-height: 0; }
+  .cinema-hero-imagem {
+    position: relative;
+    inset: auto;
+    z-index: auto;
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    object-position: center;
+    transform: none;
+  }
+  .cinema-hero::before { display: none; }
+  .cinema-hero-conteudo {
+    max-width: none;
+    padding: 28px 24px;
+    border-top: 1px solid var(--border-subtle);
+    background: var(--bg-surface);
+  }
+}
+
+@media (max-width: 767.98px) {
+  .cinema-cabecalho { flex-direction: column; align-items: flex-start; gap: 8px; }
+  .cinema-cabecalho h2 { font-size: 20px; }
+  .cinema-hero h2 { font-size: 32px; }
+  .cinema-hero-descricao { font-size: 15px; }
+  .cinema-destaque-label { margin-bottom: 20px; }
+  .cinema-bloco { margin-top: 48px; }
+  .cinema-nota { display: none; }
+  .cinema-podio { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  .cinema-podio .cinema-card-conteudo { padding: 12px; }
+  .cinema-card-titulo { font-size: 15px; }
+  .cinema-card-meta { font-size: 12px; }
+  .cinema-card-acao { font-size: 12px; }
+  .cinema-ranking { grid-auto-columns: calc((100% - 32px) / 2.3); gap: 16px; }
+  .cinema-trilho-rodape { font-size: 12px; }
+  .cinema-biblioteca summary { padding: 24px; }
+  .cinema-summary-titulo { font-size: 22px; }
+  .cinema-biblioteca-conteudo { padding: 0 24px 24px; }
+  .cinema-filtros { grid-template-columns: 1fr; gap: 16px; }
+  .cinema-biblioteca-grade { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 12px; }
+  .cinema-modal-grade { gap: 24px; padding: 20px 24px 24px; }
+  .cinema-modal h2 { font-size: 24px; }
+}
+
+@media (max-width: 479.98px) {
+  .cinema-podio { grid-template-columns: 1fr; gap: 20px; }
+  .cinema-card-podio { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1fr); align-items: center; }
+  .cinema-podio .cinema-card-conteudo { padding: 16px; }
+  .cinema-ranking { grid-auto-columns: 68%; }
+  .cinema-trilho-rodape { flex-direction: column; gap: 6px; }
+  .cinema-biblioteca summary { padding: 20px; }
+  .cinema-biblioteca-conteudo { padding: 0 16px 20px; }
+  .cinema-biblioteca-grade { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cinema-biblioteca-grade .cinema-card-conteudo { padding: 10px; }
+  .cinema-biblioteca-grade .cinema-card-titulo { font-size: 14px; }
+  .cinema-summary-nota { max-width: 24ch; }
+  .cinema-modal-grade { grid-template-columns: 1fr; }
+  .cinema-modal-visual { max-width: 150px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cinema *, .cinema-modal { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  .cinema-hero-imagem, .cinema-card:hover, .cinema-card:hover .cinema-cartaz img { transform: none; }
+  .cinema-com-movimento .cinema-revelar { opacity: 1; transform: none; }
+}

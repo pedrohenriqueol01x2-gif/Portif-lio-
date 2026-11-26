@@ -1,0 +1,359 @@
+/* BOTÕES COMPARTILHADOS Reutiliza a paleta do portfólio e reserva o recorte angular para as camadas decorativas. */
+
+.botao,
+.cinema-botao,
+.projetos-controles button,
+.cinema-seta,
+.fechar-janela,
+.cinema-fechar,
+.menu-botao,
+.js .menu-botao {
+  --botao-borda: var(--accent-primary);
+  --botao-preenchimento: var(--accent-primary);
+  --botao-texto: var(--bg-primary);
+  --botao-foco: var(--accent-secondary);
+  --botao-brilho: rgb(0 229 245 / 16%);
+  --botao-corte-inicio: 8px;
+  --botao-corte-fim: 14px;
+  position: relative;
+  isolation: isolate;
+  min-width: 44px;
+  min-height: 44px;
+  max-width: 100%;
+  padding: 10px 20px;
+  border: 1px solid transparent;
+  border-radius: 0;
+  background: transparent;
+  color: var(--botao-texto);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none;
+  white-space: normal;
+  overflow: visible;
+  overflow-wrap: anywhere;
+  transition: color 160ms ease, filter 160ms ease;
+}
+
+/* RECORTES DECORATIVOS Desenha a borda e o preenchimento com os cantos superior esquerdo e inferior direito chanfrados. */
+
+.botao::before,
+.cinema-botao::before,
+.projetos-controles button::before,
+.cinema-seta::before,
+.fechar-janela::before,
+.cinema-fechar::before,
+.menu-botao::before,
+.js .menu-botao::before,
+.botao::after,
+.cinema-botao::after,
+.projetos-controles button::after,
+.cinema-seta::after,
+.fechar-janela::after,
+.cinema-fechar::after,
+.menu-botao::after,
+.js .menu-botao::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  transition: background 160ms ease;
+}
+
+.botao::before,
+.cinema-botao::before,
+.projetos-controles button::before,
+.cinema-seta::before,
+.fechar-janela::before,
+.cinema-fechar::before,
+.menu-botao::before,
+.js .menu-botao::before {
+  inset: -1px;
+  z-index: -2;
+  background: var(--botao-borda);
+  clip-path: polygon(var(--botao-corte-inicio) 0, 100% 0, 100% calc(100% - var(--botao-corte-fim)), calc(100% - var(--botao-corte-fim)) 100%, 0 100%, 0 var(--botao-corte-inicio));
+}
+
+.botao::after,
+.cinema-botao::after,
+.projetos-controles button::after,
+.cinema-seta::after,
+.fechar-janela::after,
+.cinema-fechar::after,
+.menu-botao::after,
+.js .menu-botao::after {
+  inset: 0;
+  z-index: -1;
+  background: var(--botao-preenchimento);
+  clip-path: polygon(calc(var(--botao-corte-inicio) - 1px) 0, 100% 0, 100% calc(100% - var(--botao-corte-fim) + 1px), calc(100% - var(--botao-corte-fim) + 1px) 100%, 0 100%, 0 calc(var(--botao-corte-inicio) - 1px));
+}
+
+/* AÇÕES PRINCIPAIS Mantém os botões de destaque com pelo menos 48 pixels de altura e permite quebrar textos no celular. */
+
+.botao,
+.cinema-botao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-width: 0;
+  min-height: 48px;
+  padding: 12px 26px;
+}
+
+/* AÇÕES SECUNDÁRIAS Aplica a versão contornada aos controles, ao fechamento e aos botões com a classe botao-secundario. */
+
+.botao.botao-secundario,
+.projetos-controles button,
+.cinema-seta,
+.fechar-janela,
+.cinema-fechar,
+.menu-botao,
+.js .menu-botao {
+  --botao-borda: var(--accent-secondary);
+  --botao-preenchimento: var(--bg-primary);
+  --botao-texto: var(--text-primary);
+}
+
+/* CONTROLES COMPACTOS Reduz os recortes dos controles menores e preserva a posição do fechamento da janela de projetos. */
+
+.projetos-controles button,
+.cinema-seta,
+.fechar-janela,
+.cinema-fechar,
+.menu-botao,
+.js .menu-botao {
+  --botao-corte-inicio: 6px;
+  --botao-corte-fim: 9px;
+}
+
+.cinema-seta,
+.fechar-janela {
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  line-height: 1;
+}
+
+.cinema-seta {
+  font-size: 28px;
+}
+
+.fechar-janela {
+  position: absolute;
+  font-size: 24px;
+}
+
+/* ESTADOS DE INTERAÇÃO Usa ciano no hover e no foco, com brilho discreto e sem alterar as medidas. */
+
+.botao:hover,
+.cinema-botao:hover,
+.projetos-controles button:hover,
+.cinema-seta:hover,
+.fechar-janela:hover,
+.cinema-fechar:hover,
+.menu-botao:hover,
+.js .menu-botao:hover {
+  --botao-borda: var(--accent-secondary);
+  --botao-preenchimento: var(--bg-primary);
+  --botao-texto: var(--accent-secondary);
+  border-color: transparent;
+  background: transparent;
+  color: var(--botao-texto);
+  filter: drop-shadow(0 0 6px var(--botao-brilho));
+}
+
+.botao.botao-secundario:hover,
+.projetos-controles button:hover,
+.cinema-seta:hover,
+.fechar-janela:hover,
+.cinema-fechar:hover,
+.menu-botao:hover,
+.js .menu-botao:hover {
+  --botao-preenchimento: var(--bg-surface);
+  --botao-texto: var(--text-primary);
+}
+
+.botao:focus-visible,
+.cinema-botao:focus-visible,
+.projetos-controles button:focus-visible,
+.cinema-seta:focus-visible,
+.fechar-janela:focus-visible,
+.cinema-fechar:focus-visible,
+.menu-botao:focus-visible,
+.js .menu-botao:focus-visible {
+  outline: 2px solid var(--botao-foco);
+  outline-offset: 5px;
+}
+
+.botao:is(:disabled, [aria-disabled="true"]),
+.cinema-botao:is(:disabled, [aria-disabled="true"]),
+.projetos-controles button:is(:disabled, [aria-disabled="true"]),
+.cinema-seta:is(:disabled, [aria-disabled="true"]),
+.fechar-janela:is(:disabled, [aria-disabled="true"]),
+.cinema-fechar:is(:disabled, [aria-disabled="true"]),
+.menu-botao:is(:disabled, [aria-disabled="true"]),
+.js .menu-botao:is(:disabled, [aria-disabled="true"]),
+.botao.botao-secundario:is(:disabled, [aria-disabled="true"]) {
+  --botao-borda: var(--border-subtle);
+  --botao-preenchimento: var(--bg-primary);
+  --botao-texto: var(--text-primary);
+  border-color: transparent;
+  background: transparent;
+  color: var(--botao-texto);
+  opacity: 1;
+  cursor: default;
+  filter: none;
+}
+
+/* NAVEGADORES SEM RECORTE Mantém um botão retangular utilizável quando clip-path não estiver disponível. */
+
+@supports not (clip-path: polygon(0 0, 100% 0, 100% 100%)) {
+
+  .botao,
+  .cinema-botao,
+  .projetos-controles button,
+  .cinema-seta,
+  .fechar-janela,
+  .cinema-fechar,
+  .menu-botao,
+  .js .menu-botao,
+  .botao.botao-secundario,
+  .botao:hover,
+  .cinema-botao:hover,
+  .projetos-controles button:hover,
+  .cinema-seta:hover,
+  .fechar-janela:hover,
+  .cinema-fechar:hover,
+  .menu-botao:hover,
+  .js .menu-botao:hover,
+  .botao.botao-secundario:hover,
+  .botao:is(:disabled, [aria-disabled="true"]),
+  .cinema-botao:is(:disabled, [aria-disabled="true"]),
+  .projetos-controles button:is(:disabled, [aria-disabled="true"]),
+  .cinema-seta:is(:disabled, [aria-disabled="true"]),
+  .fechar-janela:is(:disabled, [aria-disabled="true"]),
+  .cinema-fechar:is(:disabled, [aria-disabled="true"]),
+  .menu-botao:is(:disabled, [aria-disabled="true"]),
+  .js .menu-botao:is(:disabled, [aria-disabled="true"]),
+  .botao.botao-secundario:is(:disabled, [aria-disabled="true"]) {
+    border-color: var(--botao-borda);
+    background: var(--botao-preenchimento);
+  }
+
+  .botao::before,
+  .cinema-botao::before,
+  .projetos-controles button::before,
+  .cinema-seta::before,
+  .fechar-janela::before,
+  .cinema-fechar::before,
+  .menu-botao::before,
+  .js .menu-botao::before,
+  .botao::after,
+  .cinema-botao::after,
+  .projetos-controles button::after,
+  .cinema-seta::after,
+  .fechar-janela::after,
+  .cinema-fechar::after,
+  .menu-botao::after,
+  .js .menu-botao::after {
+    display: none;
+  }
+
+}
+
+/* CORES FORÇADAS Usa as cores do sistema e uma borda retangular para preservar a identificação e o foco dos controles. */
+
+@media (forced-colors: active) {
+
+  .botao,
+  .cinema-botao,
+  .projetos-controles button,
+  .cinema-seta,
+  .fechar-janela,
+  .cinema-fechar,
+  .menu-botao,
+  .js .menu-botao,
+  .botao.botao-secundario,
+  .botao:hover,
+  .cinema-botao:hover,
+  .projetos-controles button:hover,
+  .cinema-seta:hover,
+  .fechar-janela:hover,
+  .cinema-fechar:hover,
+  .menu-botao:hover,
+  .js .menu-botao:hover,
+  .botao.botao-secundario:hover,
+  .botao:is(:disabled, [aria-disabled="true"]),
+  .cinema-botao:is(:disabled, [aria-disabled="true"]),
+  .projetos-controles button:is(:disabled, [aria-disabled="true"]),
+  .cinema-seta:is(:disabled, [aria-disabled="true"]),
+  .fechar-janela:is(:disabled, [aria-disabled="true"]),
+  .cinema-fechar:is(:disabled, [aria-disabled="true"]),
+  .menu-botao:is(:disabled, [aria-disabled="true"]),
+  .js .menu-botao:is(:disabled, [aria-disabled="true"]),
+  .botao.botao-secundario:is(:disabled, [aria-disabled="true"]) {
+    --botao-borda: ButtonText;
+    --botao-preenchimento: ButtonFace;
+    --botao-texto: ButtonText;
+    --botao-foco: Highlight;
+    border-color: var(--botao-borda);
+    background: var(--botao-preenchimento);
+    color: var(--botao-texto);
+    forced-color-adjust: auto;
+    filter: none;
+  }
+
+  .botao::before,
+  .cinema-botao::before,
+  .projetos-controles button::before,
+  .cinema-seta::before,
+  .fechar-janela::before,
+  .cinema-fechar::before,
+  .menu-botao::before,
+  .js .menu-botao::before,
+  .botao::after,
+  .cinema-botao::after,
+  .projetos-controles button::after,
+  .cinema-seta::after,
+  .fechar-janela::after,
+  .cinema-fechar::after,
+  .menu-botao::after,
+  .js .menu-botao::after {
+    display: none;
+  }
+
+}
+
+/* MOVIMENTO REDUZIDO Desativa as transições de cor quando a pessoa prefere menos animação. */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .botao,
+  .cinema-botao,
+  .projetos-controles button,
+  .cinema-seta,
+  .fechar-janela,
+  .cinema-fechar,
+  .menu-botao,
+  .js .menu-botao,
+  .botao::before,
+  .cinema-botao::before,
+  .projetos-controles button::before,
+  .cinema-seta::before,
+  .fechar-janela::before,
+  .cinema-fechar::before,
+  .menu-botao::before,
+  .js .menu-botao::before,
+  .botao::after,
+  .cinema-botao::after,
+  .projetos-controles button::after,
+  .cinema-seta::after,
+  .fechar-janela::after,
+  .cinema-fechar::after,
+  .menu-botao::after,
+  .js .menu-botao::after {
+    transition: none;
+  }
+
+}

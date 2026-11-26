@@ -1,0 +1,52 @@
+FONTES DAS IMAGENS — CINEMA
+
+Os arquivos são reproduções de cartazes promocionais dos filmes, obtidas nas páginas de cada filme no TMDB. Os cartazes e suas marcas pertencem aos respectivos estúdios e titulares. Não são imagens geradas por IA. O TMDB é a fonte de consulta e distribuição das imagens; isso não implica endosso ao portfólio.
+
+Otimização local: conversão para WebP, remoção de metadados e redução proporcional para largura máxima de 400 px ou altura máxima de 600 px, sem redesenhar o conteúdo. O banner tem até 1600 × 900 px. Data de consulta: 24/11/2026.
+
+Cada pôster representa um filme da franquia indicada; não é uma montagem de todos os episódios. As listas de filmes e o ranking no site são os fornecidos por Pedro Henrique.
+
+piratas.webp — Piratas do Caribe: A Maldição do Pérola Negra
+Página: https://www.themoviedb.org/movie/22
+Imagem: https://media.themoviedb.org/t/p/w780/qlwCuP4QC79QV5pjOI08Z7KAYxP.jpg
+
+piratas-banner.webp — imagem horizontal de Piratas do Caribe: A Maldição do Pérola Negra
+Página: https://www.themoviedb.org/movie/22
+Imagem: https://media.themoviedb.org/t/p/original/uRNgkJSkNBFbbn9fPsEjDIy8Sh3.jpg
+
+homem-de-ferro.webp — Homem de Ferro
+Página: https://www.themoviedb.org/movie/1726
+Imagem: https://media.themoviedb.org/t/p/w780/mqN7RxojEiPoh3FTSTwOtwg7KAu.jpg
+
+john-wick.webp — John Wick - De Volta ao Jogo (2014)
+Página: https://www.themoviedb.org/movie/245891-john-wick?language=pt-BR
+Imagem: https://media.themoviedb.org/t/p/original/lBcQGk1ygGM2wYmpypFrPp0YohN.jpg
+Consulta: 26/11/2026. Original de 2000 × 3000 px; WebP local de 400 × 600 px, sem redesenhar o conteúdo.
+
+mib.webp — MIB - Homens de Preto
+Página: https://www.themoviedb.org/movie/607
+Imagem: https://media.themoviedb.org/t/p/w780/bUA0TD2COayMP6ur9Qbewdbbm2e.jpg
+
+vingadores.webp — Os Vingadores: The Avengers
+Página: https://www.themoviedb.org/movie/24428
+Imagem: https://media.themoviedb.org/t/p/w780/PtSapjHdDjlVcsqdEo0u7rDE6i.jpg
+
+monsterverse.webp — Godzilla
+Página: https://www.themoviedb.org/movie/124905
+Imagem: https://media.themoviedb.org/t/p/w780/9dyFXQwmFHI1gMn2JEczgKD1hwO.jpg
+
+percy-jackson.webp — Percy Jackson e o Ladrão de Raios
+Página: https://www.themoviedb.org/movie/32657
+Imagem: https://media.themoviedb.org/t/p/w780/nuQFRVgKAXZNmjJhNuPO0dXcZqn.jpg
+
+epic.webp — Reino Escondido
+Página: https://www.themoviedb.org/movie/116711
+Imagem: https://media.themoviedb.org/t/p/w780/pwtlAQWMXLosi1gLBbdBqy5VT76.jpg
+
+gulliver.webp — As Viagens de Gulliver
+Página: https://www.themoviedb.org/movie/38745
+Imagem: https://media.themoviedb.org/t/p/w780/v1kwJwgFnS8dE3AdMhuw1ZFdfqE.jpg
+
+viagem-centro-terra.webp — Viagem ao Centro da Terra: O Filme
+Página: https://www.themoviedb.org/movie/88751
+Imagem: https://media.themoviedb.org/t/p/w780/35AI4Bmo1JrEzgMOxOARRUT9Pn6.jpg

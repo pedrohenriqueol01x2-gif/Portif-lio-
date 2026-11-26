@@ -1,0 +1,51 @@
+FONTES DAS IMAGENS — SÉRIES
+
+Os arquivos são reproduções de cartazes promocionais das séries, obtidas nas páginas de cada série no TMDB. Os cartazes, personagens e marcas pertencem aos respectivos estúdios e titulares. Não são imagens geradas por IA. O TMDB é a fonte de consulta e distribuição; isso não implica endosso ao portfólio.
+
+Otimização local: conversão para WebP, remoção de metadados e redução proporcional para largura máxima de 400 px ou altura máxima de 600 px, sem redesenhar o conteúdo. O banner tem até 1600 × 900 px. Data de consulta: 24/11/2026.
+
+One Piece refere-se ao anime iniciado em 1999.
+
+one-piece.webp — One Piece (1999)
+Página: https://www.themoviedb.org/tv/37854
+Imagem: https://media.themoviedb.org/t/p/w780/9ltisibeD4gzqjM1AzmQwCdyirQ.jpg
+
+one-piece-banner.webp — imagem horizontal da série de anime One Piece (1999)
+Página: https://www.themoviedb.org/tv/37854
+Imagem: https://media.themoviedb.org/t/p/original/2rmK7mnchw9Xr3XdiTFSxTTLXqv.jpg
+
+better-call-saul.webp — Better Call Saul (2015)
+Página: https://www.themoviedb.org/tv/60059
+Imagem: https://media.themoviedb.org/t/p/w780/tFCPd8nOqrxjKpTs0ZAdPRydQFR.jpg
+
+gravity-falls.webp — Gravity Falls: Um Verão de Mistérios (2012)
+Página: https://www.themoviedb.org/tv/40075
+Imagem: https://media.themoviedb.org/t/p/w780/21WVSbe9BB3GYnlxr4UF9H4DmO6.jpg
+
+breaking-bad.webp — Breaking Bad (2008)
+Página: https://www.themoviedb.org/tv/1396
+Imagem: https://media.themoviedb.org/t/p/w780/hGwm9Cj3CdbJIqQWNExQqiYmCd4.jpg
+
+loki.webp — Loki (2021)
+Página: https://www.themoviedb.org/tv/84958
+Imagem: https://media.themoviedb.org/t/p/w780/2TwPJfPiBI2lVrofggw3H0b4cDC.jpg
+
+la-casa-de-papel.webp — Money Heist (2017)
+Página: https://www.themoviedb.org/tv/71446
+Imagem: https://media.themoviedb.org/t/p/w780/k8ytNZ32uf4JtrtpfIw54MD0oZX.jpg
+
+star-trek-discovery.webp — Star Trek: Discovery (2017)
+Página: https://www.themoviedb.org/tv/67198
+Imagem: https://media.themoviedb.org/t/p/w780/tMM1Kwz6h1ebYSQL5V1hqC1QGCA.jpg
+
+rick-and-morty.webp — Rick e Morty (2013)
+Página: https://www.themoviedb.org/tv/60625
+Imagem: https://media.themoviedb.org/t/p/w780/5qfd0e2uMbVInX3YdeFbDsfxi1t.jpg
+
+justiceiro.webp — Marvel - O Justiceiro (2017)
+Página: https://www.themoviedb.org/tv/67178
+Imagem: https://media.themoviedb.org/t/p/w780/hKPDE2pDlA7dOwuf05uTFUjDxxX.jpg
+
+cavaleiro-da-lua.webp — Cavaleiro da Lua (2022)
+Página: https://www.themoviedb.org/tv/92749
+Imagem: https://media.themoviedb.org/t/p/w780/tkc7AVyUoG9VEeDvukN0TVqa24C.jpg

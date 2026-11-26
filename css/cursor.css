@@ -1,0 +1,91 @@
+/* CAMADA DO CURSOR Mantém o desenho fora do fluxo da página e permite clicar e selecionar o conteúdo abaixo dele. */
+
+.cursor-personalizado {
+  display: none;
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 9999;
+  user-select: none;
+}
+
+.cursor-personalizado, .cursor-personalizado * {
+  box-sizing: border-box;
+  pointer-events: none !important;
+}
+
+/* MOLDURA E CANTOS Forma um quadrado aberto com quatro cantos que o JavaScript posiciona ao redor do ponteiro. */
+
+.cursor-moldura {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 35px;
+  height: 35px;
+}
+
+.cursor-canto {
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  border-color: var(--accent-secondary, #00E5F5);
+  border-style: solid;
+  border-width: 0;
+}
+
+.cursor-canto-se {
+  top: 0;
+  left: 0;
+  border-top-width: 1px;
+  border-left-width: 1px;
+}
+
+.cursor-canto-sd {
+  top: 0;
+  right: 0;
+  border-top-width: 1px;
+  border-right-width: 1px;
+}
+
+.cursor-canto-ie {
+  bottom: 0;
+  left: 0;
+  border-bottom-width: 1px;
+  border-left-width: 1px;
+}
+
+.cursor-canto-id {
+  bottom: 0;
+  right: 0;
+  border-bottom-width: 1px;
+  border-right-width: 1px;
+}
+
+/* PONTO CENTRAL Marca a posição exata do mouse e usa um contorno escuro para continuar visível sobre imagens claras. */
+
+.cursor-ponto {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 4px;
+  margin-top: -2px;
+  margin-left: -2px;
+  border-radius: 50%;
+  background: var(--accent-tertiary, #FF389B);
+  box-shadow: 0 0 0 1px var(--bg-primary, #080D10);
+}
+
+/* ATIVAÇÃO ACESSÍVEL Exibe o desenho e oculta o cursor nativo apenas com mouse preciso e sem restrições de movimento ou cores. */
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) and (forced-colors: none) {
+  .cursor-personalizado.visivel {
+    display: block;
+  }
+
+  html.cursor-personalizado-ativo, html.cursor-personalizado-ativo * {
+    cursor: none !important;
+  }
+}
